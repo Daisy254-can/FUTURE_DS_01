@@ -1,0 +1,1001 @@
+date,region,category,product,price,quantity,revenue,month,month_name,quarter
+2024-01-01 00:00:00.000000,East,Home & Garden,Storage Box,59.57,5,297.85,1,Jan,1
+2024-01-01 08:46:07.567567,East,Clothing,Jacket,64.04,5,320.2,1,Jan,1
+2024-01-01 17:32:15.135135,Central,Home & Garden,Cushion Set,66.42,4,265.68,1,Jan,1
+2024-01-02 02:18:22.702702,Central,Clothing,Dress,71.64,2,143.28,1,Jan,1
+2024-01-02 11:04:30.270270,North,Sports,Water Bottle,74.64,3,223.92,1,Jan,1
+2024-01-02 19:50:37.837837,West,Clothing,Dress,59.59,3,178.77,1,Jan,1
+2024-01-03 04:36:45.405405,North,Home & Garden,Wall Art,33.17,3,99.51,1,Jan,1
+2024-01-03 13:22:52.972972,South,Sports,Yoga Mat,116.73,4,466.92,1,Jan,1
+2024-01-03 22:09:00.540540,North,Clothing,Jeans,42.77,2,85.54,1,Jan,1
+2024-01-04 06:55:08.108108,West,Home & Garden,Wall Art,35.89,5,179.45,1,Jan,1
+2024-01-04 15:41:15.675675,West,Food & Beverage,Coffee Beans,21.14,4,84.56,1,Jan,1
+2024-01-05 00:27:23.243243,West,Clothing,Jeans,50.87,2,101.74,1,Jan,1
+2024-01-05 09:13:30.810810,South,Clothing,Dress,60.97,4,243.88,1,Jan,1
+2024-01-05 17:59:38.378378,Central,Home & Garden,Plant Pot,45.49,2,90.98,1,Jan,1
+2024-01-06 02:45:45.945945,North,Sports,Dumbbells,73.98,4,295.92,1,Jan,1
+2024-01-06 11:31:53.513513,Central,Sports,Yoga Mat,107.34,1,107.34,1,Jan,1
+2024-01-06 20:18:01.081081,North,Electronics,Laptop,257.69,3,773.07,1,Jan,1
+2024-01-07 05:04:08.648648,East,Food & Beverage,Coffee Beans,33.3,3,99.9,1,Jan,1
+2024-01-07 13:50:16.216216,South,Sports,Dumbbells,63.42,1,63.42,1,Jan,1
+2024-01-07 22:36:23.783783,North,Home & Garden,LED Lamp,33.79,5,168.95,1,Jan,1
+2024-01-08 07:22:31.351351,East,Food & Beverage,Energy Drink,28.72,3,86.16,1,Jan,1
+2024-01-08 16:08:38.918918,North,Sports,Running Shoes,102.19,3,306.57,1,Jan,1
+2024-01-09 00:54:46.486486,South,Electronics,Smartphone,315.44,3,946.32,1,Jan,1
+2024-01-09 09:40:54.054054,Central,Electronics,Headphones,332.06,5,1660.3,1,Jan,1
+2024-01-09 18:27:01.621621,Central,Sports,Running Shoes,70.64,3,211.92,1,Jan,1
+2024-01-10 03:13:09.189189,South,Food & Beverage,Energy Drink,29.99,1,29.99,1,Jan,1
+2024-01-10 11:59:16.756756,West,Sports,Water Bottle,69.98,4,279.92,1,Jan,1
+2024-01-10 20:45:24.324324,West,Food & Beverage,Protein Shake,24.63,1,24.63,1,Jan,1
+2024-01-11 05:31:31.891891,East,Electronics,Laptop,312.51,4,1250.04,1,Jan,1
+2024-01-11 14:17:39.459459,East,Sports,Yoga Mat,56.44,3,169.32,1,Jan,1
+2024-01-11 23:03:47.027027,North,Electronics,Smart Watch,238.77,4,955.08,1,Jan,1
+2024-01-12 07:49:54.594594,West,Food & Beverage,Coffee Beans,24.77,1,24.77,1,Jan,1
+2024-01-12 16:36:02.162162,West,Clothing,Dress,54.09,2,108.18,1,Jan,1
+2024-01-13 01:22:09.729729,Central,Food & Beverage,Coffee Beans,23.2,1,23.2,1,Jan,1
+2024-01-13 10:08:17.297297,South,Food & Beverage,Coffee Beans,27.55,5,137.75,1,Jan,1
+2024-01-13 18:54:24.864864,East,Electronics,Laptop,373.37,5,1866.85,1,Jan,1
+2024-01-14 03:40:32.432432,West,Home & Garden,LED Lamp,34.41,3,103.23,1,Jan,1
+2024-01-14 12:26:40.000000,West,Electronics,Smart Watch,446.02,3,1338.06,1,Jan,1
+2024-01-14 21:12:47.567567,West,Electronics,Laptop,331.97,5,1659.85,1,Jan,1
+2024-01-15 05:58:55.135135,West,Food & Beverage,Energy Drink,31.05,3,93.15,1,Jan,1
+2024-01-15 14:45:02.702702,East,Clothing,Jacket,58.74,4,234.96,1,Jan,1
+2024-01-15 23:31:10.270270,South,Electronics,Laptop,411.05,3,1233.15,1,Jan,1
+2024-01-16 08:17:17.837837,North,Home & Garden,Plant Pot,39.03,2,78.06,1,Jan,1
+2024-01-16 17:03:25.405405,South,Food & Beverage,Energy Drink,37.14,4,148.56,1,Jan,1
+2024-01-17 01:49:32.972972,South,Home & Garden,Plant Pot,67.37,4,269.48,1,Jan,1
+2024-01-17 10:35:40.540540,East,Sports,Jump Rope,68.08,1,68.08,1,Jan,1
+2024-01-17 19:21:48.108108,East,Food & Beverage,Snack Pack,34.63,1,34.63,1,Jan,1
+2024-01-18 04:07:55.675675,North,Home & Garden,Cushion Set,37.32,4,149.28,1,Jan,1
+2024-01-18 12:54:03.243243,East,Food & Beverage,Coffee Beans,36.97,2,73.94,1,Jan,1
+2024-01-18 21:40:10.810810,East,Clothing,Jeans,73.29,1,73.29,1,Jan,1
+2024-01-19 06:26:18.378378,West,Home & Garden,Plant Pot,40.04,5,200.2,1,Jan,1
+2024-01-19 15:12:25.945945,North,Home & Garden,Cushion Set,42.59,4,170.36,1,Jan,1
+2024-01-19 23:58:33.513513,Central,Food & Beverage,Snack Pack,27.23,3,81.69,1,Jan,1
+2024-01-20 08:44:41.081081,Central,Food & Beverage,Protein Shake,27.55,4,110.2,1,Jan,1
+2024-01-20 17:30:48.648648,West,Electronics,Smart Watch,383.39,3,1150.17,1,Jan,1
+2024-01-21 02:16:56.216216,North,Home & Garden,Cushion Set,33.07,4,132.28,1,Jan,1
+2024-01-21 11:03:03.783783,Central,Home & Garden,Storage Box,63.31,4,253.24,1,Jan,1
+2024-01-21 19:49:11.351351,Central,Electronics,Smart Watch,312.76,5,1563.8,1,Jan,1
+2024-01-22 04:35:18.918918,North,Food & Beverage,Energy Drink,19.01,5,95.05,1,Jan,1
+2024-01-22 13:21:26.486486,East,Sports,Yoga Mat,66.85,1,66.85,1,Jan,1
+2024-01-22 22:07:34.054054,East,Clothing,Jeans,69.36,2,138.72,1,Jan,1
+2024-01-23 06:53:41.621621,South,Clothing,Jacket,84.11,1,84.11,1,Jan,1
+2024-01-23 15:39:49.189189,East,Electronics,Laptop,380.14,5,1900.7,1,Jan,1
+2024-01-24 00:25:56.756756,East,Clothing,Jeans,54.3,5,271.5,1,Jan,1
+2024-01-24 09:12:04.324324,North,Home & Garden,LED Lamp,54.1,4,216.4,1,Jan,1
+2024-01-24 17:58:11.891891,East,Electronics,Headphones,291.12,4,1164.48,1,Jan,1
+2024-01-25 02:44:19.459459,East,Clothing,Jeans,64.35,5,321.75,1,Jan,1
+2024-01-25 11:30:27.027027,North,Clothing,Jeans,43.79,3,131.37,1,Jan,1
+2024-01-25 20:16:34.594594,North,Home & Garden,Storage Box,61.3,4,245.2,1,Jan,1
+2024-01-26 05:02:42.162162,Central,Home & Garden,Wall Art,47.96,5,239.8,1,Jan,1
+2024-01-26 13:48:49.729729,West,Home & Garden,Cushion Set,36.28,2,72.56,1,Jan,1
+2024-01-26 22:34:57.297297,East,Home & Garden,LED Lamp,60.13,3,180.39,1,Jan,1
+2024-01-27 07:21:04.864864,South,Home & Garden,LED Lamp,32.41,5,162.05,1,Jan,1
+2024-01-27 16:07:12.432432,Central,Electronics,Headphones,223.97,2,447.94,1,Jan,1
+2024-01-28 00:53:20.000000,North,Electronics,Smartphone,368.45,5,1842.25,1,Jan,1
+2024-01-28 09:39:27.567567,Central,Electronics,Smart Watch,356.81,3,1070.43,1,Jan,1
+2024-01-28 18:25:35.135135,East,Home & Garden,LED Lamp,58.78,1,58.78,1,Jan,1
+2024-01-29 03:11:42.702702,Central,Sports,Water Bottle,62.03,4,248.12,1,Jan,1
+2024-01-29 11:57:50.270270,South,Sports,Water Bottle,104.86,5,524.3,1,Jan,1
+2024-01-29 20:43:57.837837,Central,Home & Garden,Plant Pot,45.85,2,91.7,1,Jan,1
+2024-01-30 05:30:05.405405,South,Sports,Water Bottle,72.7,2,145.4,1,Jan,1
+2024-01-30 14:16:12.972972,South,Clothing,Jacket,66.05,5,330.25,1,Jan,1
+2024-01-30 23:02:20.540540,South,Sports,Water Bottle,57.7,3,173.1,1,Jan,1
+2024-01-31 07:48:28.108108,South,Home & Garden,Wall Art,52.14,1,52.14,1,Jan,1
+2024-01-31 16:34:35.675675,East,Electronics,Smart Watch,406.95,4,1627.8,1,Jan,1
+2024-02-01 01:20:43.243243,North,Food & Beverage,Coffee Beans,30.53,3,91.59,2,Feb,1
+2024-02-01 10:06:50.810810,Central,Home & Garden,Storage Box,39.23,2,78.46,2,Feb,1
+2024-02-01 18:52:58.378378,South,Sports,Running Shoes,99.71,1,99.71,2,Feb,1
+2024-02-02 03:39:05.945945,South,Clothing,Sneakers,74.72,2,149.44,2,Feb,1
+2024-02-02 12:25:13.513513,West,Food & Beverage,Coffee Beans,31.36,2,62.72,2,Feb,1
+2024-02-02 21:11:21.081081,Central,Sports,Running Shoes,58.51,1,58.51,2,Feb,1
+2024-02-03 05:57:28.648648,North,Sports,Jump Rope,91.07,5,455.35,2,Feb,1
+2024-02-03 14:43:36.216216,North,Electronics,Tablet,385.6,4,1542.4,2,Feb,1
+2024-02-03 23:29:43.783783,Central,Clothing,T-Shirt,53.45,5,267.25,2,Feb,1
+2024-02-04 08:15:51.351351,North,Electronics,Tablet,300.65,1,300.65,2,Feb,1
+2024-02-04 17:01:58.918918,Central,Home & Garden,Plant Pot,63.74,1,63.74,2,Feb,1
+2024-02-05 01:48:06.486486,Central,Home & Garden,Wall Art,64.09,4,256.36,2,Feb,1
+2024-02-05 10:34:14.054054,West,Electronics,Headphones,347.63,5,1738.15,2,Feb,1
+2024-02-05 19:20:21.621621,West,Sports,Running Shoes,77.03,3,231.09,2,Feb,1
+2024-02-06 04:06:29.189189,Central,Sports,Water Bottle,106.66,1,106.66,2,Feb,1
+2024-02-06 12:52:36.756756,South,Sports,Jump Rope,118.35,2,236.7,2,Feb,1
+2024-02-06 21:38:44.324324,Central,Sports,Running Shoes,78.46,2,156.92,2,Feb,1
+2024-02-07 06:24:51.891891,South,Home & Garden,Plant Pot,61.63,1,61.63,2,Feb,1
+2024-02-07 15:10:59.459459,South,Sports,Jump Rope,81.39,3,244.17,2,Feb,1
+2024-02-07 23:57:07.027027,Central,Clothing,Jeans,66.64,3,199.92,2,Feb,1
+2024-02-08 08:43:14.594594,West,Sports,Yoga Mat,71.15,1,71.15,2,Feb,1
+2024-02-08 17:29:22.162162,West,Sports,Water Bottle,80.08,3,240.24,2,Feb,1
+2024-02-09 02:15:29.729729,East,Sports,Water Bottle,71.92,3,215.76,2,Feb,1
+2024-02-09 11:01:37.297297,Central,Food & Beverage,Tea Set,25.6,2,51.2,2,Feb,1
+2024-02-09 19:47:44.864864,Central,Home & Garden,Wall Art,61.12,1,61.12,2,Feb,1
+2024-02-10 04:33:52.432432,West,Food & Beverage,Tea Set,36.74,4,146.96,2,Feb,1
+2024-02-10 13:20:00.000000,North,Electronics,Laptop,263.66,2,527.32,2,Feb,1
+2024-02-10 22:06:07.567567,Central,Home & Garden,Storage Box,33.05,5,165.25,2,Feb,1
+2024-02-11 06:52:15.135135,West,Sports,Running Shoes,60.72,3,182.16,2,Feb,1
+2024-02-11 15:38:22.702702,North,Food & Beverage,Energy Drink,27.96,1,27.96,2,Feb,1
+2024-02-12 00:24:30.270270,Central,Electronics,Laptop,377.26,3,1131.78,2,Feb,1
+2024-02-12 09:10:37.837837,West,Electronics,Tablet,440.09,4,1760.36,2,Feb,1
+2024-02-12 17:56:45.405405,South,Home & Garden,Storage Box,38.27,2,76.54,2,Feb,1
+2024-02-13 02:42:52.972972,South,Clothing,Dress,54.77,5,273.85,2,Feb,1
+2024-02-13 11:29:00.540540,East,Electronics,Headphones,377.56,1,377.56,2,Feb,1
+2024-02-13 20:15:08.108108,Central,Electronics,Laptop,405.31,4,1621.24,2,Feb,1
+2024-02-14 05:01:15.675675,East,Sports,Jump Rope,108.64,2,217.28,2,Feb,1
+2024-02-14 13:47:23.243243,North,Food & Beverage,Tea Set,25.86,2,51.72,2,Feb,1
+2024-02-14 22:33:30.810810,Central,Food & Beverage,Tea Set,18.03,1,18.03,2,Feb,1
+2024-02-15 07:19:38.378378,North,Electronics,Smartphone,300.42,2,600.84,2,Feb,1
+2024-02-15 16:05:45.945945,East,Electronics,Tablet,346.58,1,346.58,2,Feb,1
+2024-02-16 00:51:53.513513,East,Clothing,T-Shirt,48.42,5,242.1,2,Feb,1
+2024-02-16 09:38:01.081081,Central,Home & Garden,Plant Pot,67.49,3,202.47,2,Feb,1
+2024-02-16 18:24:08.648648,Central,Sports,Jump Rope,116.47,2,232.94,2,Feb,1
+2024-02-17 03:10:16.216216,Central,Food & Beverage,Coffee Beans,26.51,1,26.51,2,Feb,1
+2024-02-17 11:56:23.783783,Central,Food & Beverage,Tea Set,21.64,1,21.64,2,Feb,1
+2024-02-17 20:42:31.351351,West,Electronics,Smartphone,274.48,2,548.96,2,Feb,1
+2024-02-18 05:28:38.918918,East,Clothing,Jeans,66.97,4,267.88,2,Feb,1
+2024-02-18 14:14:46.486486,Central,Electronics,Headphones,231.22,3,693.66,2,Feb,1
+2024-02-18 23:00:54.054054,Central,Electronics,Laptop,358.87,2,717.74,2,Feb,1
+2024-02-19 07:47:01.621621,West,Food & Beverage,Snack Pack,37.11,2,74.22,2,Feb,1
+2024-02-19 16:33:09.189189,East,Clothing,Jeans,46.37,2,92.74,2,Feb,1
+2024-02-20 01:19:16.756756,North,Home & Garden,Plant Pot,59.71,4,238.84,2,Feb,1
+2024-02-20 10:05:24.324324,North,Clothing,Jacket,87.58,4,350.32,2,Feb,1
+2024-02-20 18:51:31.891891,South,Clothing,T-Shirt,78.91,4,315.64,2,Feb,1
+2024-02-21 03:37:39.459459,Central,Sports,Dumbbells,78.23,3,234.69,2,Feb,1
+2024-02-21 12:23:47.027027,East,Food & Beverage,Snack Pack,28.25,3,84.75,2,Feb,1
+2024-02-21 21:09:54.594594,North,Home & Garden,Wall Art,63.78,3,191.34,2,Feb,1
+2024-02-22 05:56:02.162162,South,Food & Beverage,Tea Set,29.54,3,88.62,2,Feb,1
+2024-02-22 14:42:09.729729,Central,Food & Beverage,Tea Set,24.4,2,48.8,2,Feb,1
+2024-02-22 23:28:17.297297,North,Sports,Jump Rope,90.2,4,360.8,2,Feb,1
+2024-02-23 08:14:24.864864,North,Clothing,Jeans,66.16,5,330.8,2,Feb,1
+2024-02-23 17:00:32.432432,South,Food & Beverage,Coffee Beans,33.49,1,33.49,2,Feb,1
+2024-02-24 01:46:40.000000,North,Food & Beverage,Tea Set,23.04,1,23.04,2,Feb,1
+2024-02-24 10:32:47.567567,Central,Electronics,Tablet,446.7,2,893.4,2,Feb,1
+2024-02-24 19:18:55.135135,Central,Home & Garden,LED Lamp,33.74,3,101.22,2,Feb,1
+2024-02-25 04:05:02.702702,East,Food & Beverage,Snack Pack,28.14,5,140.7,2,Feb,1
+2024-02-25 12:51:10.270270,East,Clothing,Jeans,61.06,1,61.06,2,Feb,1
+2024-02-25 21:37:17.837837,South,Sports,Water Bottle,92.09,1,92.09,2,Feb,1
+2024-02-26 06:23:25.405405,North,Clothing,Dress,84.75,4,339.0,2,Feb,1
+2024-02-26 15:09:32.972972,South,Electronics,Headphones,399.4,5,1997.0,2,Feb,1
+2024-02-26 23:55:40.540540,South,Clothing,Dress,68.77,1,68.77,2,Feb,1
+2024-02-27 08:41:48.108108,South,Home & Garden,Cushion Set,41.72,4,166.88,2,Feb,1
+2024-02-27 17:27:55.675675,East,Clothing,Jeans,59.09,5,295.45,2,Feb,1
+2024-02-28 02:14:03.243243,North,Sports,Yoga Mat,56.48,5,282.4,2,Feb,1
+2024-02-28 11:00:10.810810,North,Home & Garden,Cushion Set,34.39,3,103.17,2,Feb,1
+2024-02-28 19:46:18.378378,South,Sports,Water Bottle,92.86,3,278.58,2,Feb,1
+2024-02-29 04:32:25.945945,East,Home & Garden,Plant Pot,61.05,2,122.1,2,Feb,1
+2024-02-29 13:18:33.513513,East,Food & Beverage,Protein Shake,34.27,5,171.35,2,Feb,1
+2024-02-29 22:04:41.081081,East,Clothing,Dress,51.58,4,206.32,2,Feb,1
+2024-03-01 06:50:48.648648,North,Electronics,Headphones,356.55,5,1782.75,3,Mar,1
+2024-03-01 15:36:56.216216,Central,Food & Beverage,Energy Drink,28.15,1,28.15,3,Mar,1
+2024-03-02 00:23:03.783783,Central,Clothing,Jeans,45.04,4,180.16,3,Mar,1
+2024-03-02 09:09:11.351351,South,Clothing,Sneakers,46.22,5,231.1,3,Mar,1
+2024-03-02 17:55:18.918918,North,Electronics,Laptop,352.95,3,1058.85,3,Mar,1
+2024-03-03 02:41:26.486486,West,Electronics,Smart Watch,441.61,5,2208.05,3,Mar,1
+2024-03-03 11:27:34.054054,South,Food & Beverage,Coffee Beans,21.12,3,63.36,3,Mar,1
+2024-03-03 20:13:41.621621,Central,Electronics,Headphones,243.55,1,243.55,3,Mar,1
+2024-03-04 04:59:49.189189,East,Sports,Water Bottle,66.51,5,332.55,3,Mar,1
+2024-03-04 13:45:56.756756,South,Food & Beverage,Snack Pack,35.66,1,35.66,3,Mar,1
+2024-03-04 22:32:04.324324,North,Sports,Dumbbells,99.71,3,299.13,3,Mar,1
+2024-03-05 07:18:11.891891,North,Sports,Yoga Mat,70.86,1,70.86,3,Mar,1
+2024-03-05 16:04:19.459459,East,Clothing,Sneakers,68.06,3,204.18,3,Mar,1
+2024-03-06 00:50:27.027027,West,Food & Beverage,Protein Shake,33.38,5,166.9,3,Mar,1
+2024-03-06 09:36:34.594594,East,Electronics,Headphones,399.26,1,399.26,3,Mar,1
+2024-03-06 18:22:42.162162,Central,Electronics,Smart Watch,396.86,1,396.86,3,Mar,1
+2024-03-07 03:08:49.729729,South,Home & Garden,LED Lamp,49.28,2,98.56,3,Mar,1
+2024-03-07 11:54:57.297297,West,Electronics,Smart Watch,319.68,4,1278.72,3,Mar,1
+2024-03-07 20:41:04.864864,Central,Sports,Jump Rope,70.67,4,282.68,3,Mar,1
+2024-03-08 05:27:12.432432,East,Sports,Dumbbells,97.03,3,291.09,3,Mar,1
+2024-03-08 14:13:20.000000,South,Home & Garden,Wall Art,40.56,5,202.8,3,Mar,1
+2024-03-08 22:59:27.567567,South,Home & Garden,Cushion Set,43.83,2,87.66,3,Mar,1
+2024-03-09 07:45:35.135135,South,Food & Beverage,Energy Drink,29.22,2,58.44,3,Mar,1
+2024-03-09 16:31:42.702702,West,Electronics,Laptop,352.31,4,1409.24,3,Mar,1
+2024-03-10 01:17:50.270270,Central,Home & Garden,Wall Art,64.71,2,129.42,3,Mar,1
+2024-03-10 10:03:57.837837,South,Electronics,Headphones,226.54,3,679.62,3,Mar,1
+2024-03-10 18:50:05.405405,East,Sports,Yoga Mat,84.85,5,424.25,3,Mar,1
+2024-03-11 03:36:12.972972,West,Sports,Dumbbells,63.98,1,63.98,3,Mar,1
+2024-03-11 12:22:20.540540,Central,Electronics,Tablet,301.03,5,1505.15,3,Mar,1
+2024-03-11 21:08:28.108108,West,Electronics,Smartphone,399.07,2,798.14,3,Mar,1
+2024-03-12 05:54:35.675675,West,Electronics,Tablet,338.97,3,1016.91,3,Mar,1
+2024-03-12 14:40:43.243243,East,Clothing,Jeans,77.4,1,77.4,3,Mar,1
+2024-03-12 23:26:50.810810,West,Food & Beverage,Snack Pack,35.75,1,35.75,3,Mar,1
+2024-03-13 08:12:58.378378,North,Home & Garden,Storage Box,44.55,3,133.65,3,Mar,1
+2024-03-13 16:59:05.945945,South,Clothing,Dress,73.85,1,73.85,3,Mar,1
+2024-03-14 01:45:13.513513,North,Home & Garden,Plant Pot,51.56,4,206.24,3,Mar,1
+2024-03-14 10:31:21.081081,North,Sports,Yoga Mat,75.84,3,227.52,3,Mar,1
+2024-03-14 19:17:28.648648,Central,Food & Beverage,Snack Pack,30.0,5,150.0,3,Mar,1
+2024-03-15 04:03:36.216216,North,Food & Beverage,Protein Shake,33.01,2,66.02,3,Mar,1
+2024-03-15 12:49:43.783783,North,Clothing,Dress,61.24,3,183.72,3,Mar,1
+2024-03-15 21:35:51.351351,Central,Home & Garden,Plant Pot,34.22,3,102.66,3,Mar,1
+2024-03-16 06:21:58.918918,East,Clothing,Jeans,72.91,4,291.64,3,Mar,1
+2024-03-16 15:08:06.486486,South,Electronics,Headphones,418.08,1,418.08,3,Mar,1
+2024-03-16 23:54:14.054054,East,Electronics,Tablet,331.32,1,331.32,3,Mar,1
+2024-03-17 08:40:21.621621,East,Sports,Running Shoes,97.78,2,195.56,3,Mar,1
+2024-03-17 17:26:29.189189,West,Food & Beverage,Snack Pack,36.39,5,181.95,3,Mar,1
+2024-03-18 02:12:36.756756,North,Clothing,Jeans,51.98,3,155.94,3,Mar,1
+2024-03-18 10:58:44.324324,West,Sports,Running Shoes,97.15,2,194.3,3,Mar,1
+2024-03-18 19:44:51.891891,Central,Clothing,T-Shirt,58.41,2,116.82,3,Mar,1
+2024-03-19 04:30:59.459459,West,Clothing,Jacket,81.87,5,409.35,3,Mar,1
+2024-03-19 13:17:07.027027,Central,Electronics,Smartphone,280.67,4,1122.68,3,Mar,1
+2024-03-19 22:03:14.594594,North,Clothing,Dress,83.69,3,251.07,3,Mar,1
+2024-03-20 06:49:22.162162,East,Electronics,Smartphone,332.99,1,332.99,3,Mar,1
+2024-03-20 15:35:29.729729,North,Clothing,Sneakers,54.38,3,163.14,3,Mar,1
+2024-03-21 00:21:37.297297,South,Home & Garden,LED Lamp,63.92,2,127.84,3,Mar,1
+2024-03-21 09:07:44.864864,South,Sports,Running Shoes,89.9,2,179.8,3,Mar,1
+2024-03-21 17:53:52.432432,South,Home & Garden,Plant Pot,51.45,1,51.45,3,Mar,1
+2024-03-22 02:40:00.000000,Central,Clothing,Dress,42.53,5,212.65,3,Mar,1
+2024-03-22 11:26:07.567567,East,Food & Beverage,Coffee Beans,29.45,4,117.8,3,Mar,1
+2024-03-22 20:12:15.135135,Central,Sports,Yoga Mat,67.22,5,336.1,3,Mar,1
+2024-03-23 04:58:22.702702,Central,Electronics,Smartphone,301.95,2,603.9,3,Mar,1
+2024-03-23 13:44:30.270270,East,Clothing,Dress,50.85,5,254.25,3,Mar,1
+2024-03-23 22:30:37.837837,South,Home & Garden,Cushion Set,33.96,3,101.88,3,Mar,1
+2024-03-24 07:16:45.405405,North,Food & Beverage,Energy Drink,31.93,3,95.79,3,Mar,1
+2024-03-24 16:02:52.972972,North,Clothing,Sneakers,54.96,4,219.84,3,Mar,1
+2024-03-25 00:49:00.540540,West,Food & Beverage,Snack Pack,18.53,3,55.59,3,Mar,1
+2024-03-25 09:35:08.108108,South,Sports,Running Shoes,95.89,2,191.78,3,Mar,1
+2024-03-25 18:21:15.675675,North,Sports,Yoga Mat,78.5,1,78.5,3,Mar,1
+2024-03-26 03:07:23.243243,East,Electronics,Smart Watch,353.59,1,353.59,3,Mar,1
+2024-03-26 11:53:30.810810,South,Food & Beverage,Snack Pack,33.49,4,133.96,3,Mar,1
+2024-03-26 20:39:38.378378,West,Food & Beverage,Protein Shake,24.72,4,98.88,3,Mar,1
+2024-03-27 05:25:45.945945,North,Food & Beverage,Snack Pack,20.24,2,40.48,3,Mar,1
+2024-03-27 14:11:53.513513,West,Electronics,Laptop,340.06,3,1020.18,3,Mar,1
+2024-03-27 22:58:01.081081,Central,Sports,Yoga Mat,100.31,1,100.31,3,Mar,1
+2024-03-28 07:44:08.648648,West,Clothing,T-Shirt,52.62,2,105.24,3,Mar,1
+2024-03-28 16:30:16.216216,South,Electronics,Smart Watch,219.46,2,438.92,3,Mar,1
+2024-03-29 01:16:23.783783,Central,Electronics,Smartphone,323.57,5,1617.85,3,Mar,1
+2024-03-29 10:02:31.351351,South,Electronics,Tablet,311.22,5,1556.1,3,Mar,1
+2024-03-29 18:48:38.918918,East,Clothing,Dress,57.32,2,114.64,3,Mar,1
+2024-03-30 03:34:46.486486,West,Electronics,Tablet,238.94,2,477.88,3,Mar,1
+2024-03-30 12:20:54.054054,East,Food & Beverage,Tea Set,24.3,4,97.2,3,Mar,1
+2024-03-30 21:07:01.621621,Central,Electronics,Headphones,368.8,5,1844.0,3,Mar,1
+2024-03-31 05:53:09.189189,Central,Clothing,T-Shirt,71.56,2,143.12,3,Mar,1
+2024-03-31 14:39:16.756756,South,Food & Beverage,Protein Shake,17.93,5,89.65,3,Mar,1
+2024-03-31 23:25:24.324324,East,Sports,Dumbbells,60.48,4,241.92,3,Mar,1
+2024-04-01 08:11:31.891891,Central,Sports,Yoga Mat,58.41,4,233.64,4,Apr,2
+2024-04-01 16:57:39.459459,North,Electronics,Headphones,394.39,1,394.39,4,Apr,2
+2024-04-02 01:43:47.027027,North,Home & Garden,Storage Box,40.1,3,120.3,4,Apr,2
+2024-04-02 10:29:54.594594,West,Sports,Dumbbells,101.8,5,509.0,4,Apr,2
+2024-04-02 19:16:02.162162,Central,Electronics,Laptop,447.05,1,447.05,4,Apr,2
+2024-04-03 04:02:09.729729,West,Electronics,Laptop,262.38,2,524.76,4,Apr,2
+2024-04-03 12:48:17.297297,Central,Sports,Jump Rope,61.72,3,185.16,4,Apr,2
+2024-04-03 21:34:24.864864,North,Sports,Dumbbells,103.57,4,414.28,4,Apr,2
+2024-04-04 06:20:32.432432,Central,Food & Beverage,Energy Drink,30.49,5,152.45,4,Apr,2
+2024-04-04 15:06:40.000000,South,Food & Beverage,Tea Set,18.44,1,18.44,4,Apr,2
+2024-04-04 23:52:47.567567,North,Clothing,T-Shirt,87.95,5,439.75,4,Apr,2
+2024-04-05 08:38:55.135135,North,Sports,Yoga Mat,115.38,2,230.76,4,Apr,2
+2024-04-05 17:25:02.702702,East,Electronics,Smart Watch,305.1,2,610.2,4,Apr,2
+2024-04-06 02:11:10.270270,East,Clothing,T-Shirt,81.16,5,405.8,4,Apr,2
+2024-04-06 10:57:17.837837,North,Sports,Yoga Mat,113.27,5,566.35,4,Apr,2
+2024-04-06 19:43:25.405405,North,Clothing,Jacket,60.78,3,182.34,4,Apr,2
+2024-04-07 04:29:32.972972,North,Home & Garden,Storage Box,33.1,2,66.2,4,Apr,2
+2024-04-07 13:15:40.540540,North,Home & Garden,LED Lamp,43.35,1,43.35,4,Apr,2
+2024-04-07 22:01:48.108108,East,Sports,Running Shoes,74.01,4,296.04,4,Apr,2
+2024-04-08 06:47:55.675675,South,Food & Beverage,Tea Set,28.15,5,140.75,4,Apr,2
+2024-04-08 15:34:03.243243,West,Home & Garden,Storage Box,34.24,1,34.24,4,Apr,2
+2024-04-09 00:20:10.810810,Central,Clothing,Sneakers,85.51,3,256.53,4,Apr,2
+2024-04-09 09:06:18.378378,Central,Clothing,Jacket,54.82,3,164.46,4,Apr,2
+2024-04-09 17:52:25.945945,East,Home & Garden,Plant Pot,62.72,1,62.72,4,Apr,2
+2024-04-10 02:38:33.513513,Central,Sports,Running Shoes,100.64,2,201.28,4,Apr,2
+2024-04-10 11:24:41.081081,West,Home & Garden,Cushion Set,37.21,3,111.63,4,Apr,2
+2024-04-10 20:10:48.648648,North,Sports,Dumbbells,57.87,2,115.74,4,Apr,2
+2024-04-11 04:56:56.216216,Central,Clothing,Jacket,77.69,2,155.38,4,Apr,2
+2024-04-11 13:43:03.783783,Central,Home & Garden,LED Lamp,49.77,2,99.54,4,Apr,2
+2024-04-11 22:29:11.351351,North,Sports,Running Shoes,91.83,2,183.66,4,Apr,2
+2024-04-12 07:15:18.918918,East,Home & Garden,Storage Box,36.12,3,108.36,4,Apr,2
+2024-04-12 16:01:26.486486,South,Clothing,T-Shirt,58.41,4,233.64,4,Apr,2
+2024-04-13 00:47:34.054054,West,Sports,Jump Rope,67.12,4,268.48,4,Apr,2
+2024-04-13 09:33:41.621621,East,Clothing,Dress,49.99,4,199.96,4,Apr,2
+2024-04-13 18:19:49.189189,North,Electronics,Smartphone,223.9,3,671.7,4,Apr,2
+2024-04-14 03:05:56.756756,Central,Clothing,Jeans,63.41,3,190.23,4,Apr,2
+2024-04-14 11:52:04.324324,Central,Food & Beverage,Energy Drink,25.17,5,125.85,4,Apr,2
+2024-04-14 20:38:11.891891,East,Food & Beverage,Coffee Beans,22.55,2,45.1,4,Apr,2
+2024-04-15 05:24:19.459459,Central,Clothing,Jeans,87.33,3,261.99,4,Apr,2
+2024-04-15 14:10:27.027027,Central,Sports,Yoga Mat,100.4,4,401.6,4,Apr,2
+2024-04-15 22:56:34.594594,East,Clothing,Dress,55.12,1,55.12,4,Apr,2
+2024-04-16 07:42:42.162162,Central,Home & Garden,Wall Art,65.47,5,327.35,4,Apr,2
+2024-04-16 16:28:49.729729,East,Food & Beverage,Energy Drink,22.98,3,68.94,4,Apr,2
+2024-04-17 01:14:57.297297,South,Food & Beverage,Coffee Beans,35.38,2,70.76,4,Apr,2
+2024-04-17 10:01:04.864864,North,Sports,Running Shoes,97.71,4,390.84,4,Apr,2
+2024-04-17 18:47:12.432432,East,Clothing,Dress,88.47,1,88.47,4,Apr,2
+2024-04-18 03:33:20.000000,Central,Electronics,Smart Watch,246.88,3,740.64,4,Apr,2
+2024-04-18 12:19:27.567567,East,Clothing,Dress,80.25,4,321.0,4,Apr,2
+2024-04-18 21:05:35.135135,South,Sports,Water Bottle,95.47,1,95.47,4,Apr,2
+2024-04-19 05:51:42.702702,West,Electronics,Headphones,313.27,1,313.27,4,Apr,2
+2024-04-19 14:37:50.270270,Central,Home & Garden,Storage Box,52.75,3,158.25,4,Apr,2
+2024-04-19 23:23:57.837837,Central,Sports,Yoga Mat,60.64,2,121.28,4,Apr,2
+2024-04-20 08:10:05.405405,North,Food & Beverage,Tea Set,34.7,1,34.7,4,Apr,2
+2024-04-20 16:56:12.972972,North,Food & Beverage,Snack Pack,22.34,1,22.34,4,Apr,2
+2024-04-21 01:42:20.540540,North,Home & Garden,Wall Art,51.65,2,103.3,4,Apr,2
+2024-04-21 10:28:28.108108,South,Home & Garden,Plant Pot,50.73,1,50.73,4,Apr,2
+2024-04-21 19:14:35.675675,Central,Sports,Yoga Mat,61.03,2,122.06,4,Apr,2
+2024-04-22 04:00:43.243243,South,Clothing,Jeans,81.43,2,162.86,4,Apr,2
+2024-04-22 12:46:50.810810,East,Home & Garden,Plant Pot,35.97,3,107.91,4,Apr,2
+2024-04-22 21:32:58.378378,North,Electronics,Laptop,380.17,2,760.34,4,Apr,2
+2024-04-23 06:19:05.945945,East,Home & Garden,Wall Art,48.94,3,146.82,4,Apr,2
+2024-04-23 15:05:13.513513,South,Home & Garden,Wall Art,59.72,3,179.16,4,Apr,2
+2024-04-23 23:51:21.081081,South,Electronics,Headphones,315.27,2,630.54,4,Apr,2
+2024-04-24 08:37:28.648648,Central,Home & Garden,Wall Art,48.75,3,146.25,4,Apr,2
+2024-04-24 17:23:36.216216,West,Clothing,Jacket,77.73,5,388.65,4,Apr,2
+2024-04-25 02:09:43.783783,West,Sports,Running Shoes,91.54,2,183.08,4,Apr,2
+2024-04-25 10:55:51.351351,North,Food & Beverage,Tea Set,27.37,4,109.48,4,Apr,2
+2024-04-25 19:41:58.918918,East,Clothing,Jacket,52.59,1,52.59,4,Apr,2
+2024-04-26 04:28:06.486486,Central,Home & Garden,Plant Pot,57.68,5,288.4,4,Apr,2
+2024-04-26 13:14:14.054054,West,Home & Garden,Storage Box,57.97,4,231.88,4,Apr,2
+2024-04-26 22:00:21.621621,North,Home & Garden,LED Lamp,50.0,1,50.0,4,Apr,2
+2024-04-27 06:46:29.189189,Central,Home & Garden,LED Lamp,45.74,4,182.96,4,Apr,2
+2024-04-27 15:32:36.756756,West,Clothing,Jeans,62.24,2,124.48,4,Apr,2
+2024-04-28 00:18:44.324324,South,Food & Beverage,Snack Pack,35.75,4,143.0,4,Apr,2
+2024-04-28 09:04:51.891891,South,Food & Beverage,Tea Set,30.13,1,30.13,4,Apr,2
+2024-04-28 17:50:59.459459,West,Food & Beverage,Protein Shake,35.68,2,71.36,4,Apr,2
+2024-04-29 02:37:07.027027,Central,Home & Garden,LED Lamp,62.26,5,311.3,4,Apr,2
+2024-04-29 11:23:14.594594,Central,Electronics,Headphones,316.87,1,316.87,4,Apr,2
+2024-04-29 20:09:22.162162,North,Home & Garden,LED Lamp,45.58,1,45.58,4,Apr,2
+2024-04-30 04:55:29.729729,East,Home & Garden,LED Lamp,55.14,1,55.14,4,Apr,2
+2024-04-30 13:41:37.297297,Central,Home & Garden,Wall Art,40.03,3,120.09,4,Apr,2
+2024-04-30 22:27:44.864864,South,Clothing,Jacket,63.54,4,254.16,4,Apr,2
+2024-05-01 07:13:52.432432,Central,Electronics,Laptop,269.69,3,809.07,5,May,2
+2024-05-01 16:00:00.000000,North,Home & Garden,Plant Pot,37.51,4,150.04,5,May,2
+2024-05-02 00:46:07.567567,East,Home & Garden,Plant Pot,58.01,5,290.05,5,May,2
+2024-05-02 09:32:15.135135,North,Home & Garden,Storage Box,61.89,4,247.56,5,May,2
+2024-05-02 18:18:22.702702,East,Home & Garden,Wall Art,35.53,2,71.06,5,May,2
+2024-05-03 03:04:30.270270,Central,Clothing,T-Shirt,86.96,5,434.8,5,May,2
+2024-05-03 11:50:37.837837,Central,Electronics,Tablet,434.13,5,2170.65,5,May,2
+2024-05-03 20:36:45.405405,East,Electronics,Laptop,219.98,2,439.96,5,May,2
+2024-05-04 05:22:52.972972,South,Home & Garden,Storage Box,66.24,3,198.72,5,May,2
+2024-05-04 14:09:00.540540,South,Clothing,T-Shirt,88.71,3,266.13,5,May,2
+2024-05-04 22:55:08.108108,West,Clothing,Dress,48.04,5,240.2,5,May,2
+2024-05-05 07:41:15.675675,South,Home & Garden,LED Lamp,57.88,2,115.76,5,May,2
+2024-05-05 16:27:23.243243,Central,Sports,Yoga Mat,84.4,5,422.0,5,May,2
+2024-05-06 01:13:30.810810,South,Clothing,T-Shirt,59.97,2,119.94,5,May,2
+2024-05-06 09:59:38.378378,South,Clothing,T-Shirt,83.71,1,83.71,5,May,2
+2024-05-06 18:45:45.945945,North,Home & Garden,Cushion Set,56.32,1,56.32,5,May,2
+2024-05-07 03:31:53.513513,Central,Electronics,Tablet,370.07,1,370.07,5,May,2
+2024-05-07 12:18:01.081081,South,Clothing,Dress,89.97,1,89.97,5,May,2
+2024-05-07 21:04:08.648648,North,Electronics,Laptop,418.98,1,418.98,5,May,2
+2024-05-08 05:50:16.216216,North,Sports,Jump Rope,62.98,2,125.96,5,May,2
+2024-05-08 14:36:23.783783,East,Sports,Water Bottle,107.7,2,215.4,5,May,2
+2024-05-08 23:22:31.351351,East,Sports,Yoga Mat,111.61,1,111.61,5,May,2
+2024-05-09 08:08:38.918918,North,Electronics,Smart Watch,297.95,5,1489.75,5,May,2
+2024-05-09 16:54:46.486486,Central,Food & Beverage,Energy Drink,26.47,1,26.47,5,May,2
+2024-05-10 01:40:54.054054,West,Electronics,Tablet,213.52,3,640.56,5,May,2
+2024-05-10 10:27:01.621621,South,Food & Beverage,Protein Shake,26.77,3,80.31,5,May,2
+2024-05-10 19:13:09.189189,South,Sports,Dumbbells,86.67,5,433.35,5,May,2
+2024-05-11 03:59:16.756756,North,Sports,Dumbbells,80.33,2,160.66,5,May,2
+2024-05-11 12:45:24.324324,West,Sports,Water Bottle,94.91,2,189.82,5,May,2
+2024-05-11 21:31:31.891891,East,Home & Garden,Cushion Set,32.16,3,96.48,5,May,2
+2024-05-12 06:17:39.459459,North,Sports,Water Bottle,97.9,3,293.7,5,May,2
+2024-05-12 15:03:47.027027,Central,Home & Garden,Storage Box,44.16,2,88.32,5,May,2
+2024-05-12 23:49:54.594594,Central,Sports,Water Bottle,74.23,3,222.69,5,May,2
+2024-05-13 08:36:02.162162,East,Sports,Water Bottle,93.18,2,186.36,5,May,2
+2024-05-13 17:22:09.729729,South,Home & Garden,LED Lamp,41.31,4,165.24,5,May,2
+2024-05-14 02:08:17.297297,East,Clothing,T-Shirt,47.91,4,191.64,5,May,2
+2024-05-14 10:54:24.864864,North,Clothing,Sneakers,69.23,2,138.46,5,May,2
+2024-05-14 19:40:32.432432,West,Home & Garden,Wall Art,34.63,1,34.63,5,May,2
+2024-05-15 04:26:40.000000,South,Home & Garden,Storage Box,35.54,5,177.7,5,May,2
+2024-05-15 13:12:47.567567,North,Sports,Water Bottle,106.8,2,213.6,5,May,2
+2024-05-15 21:58:55.135135,Central,Clothing,T-Shirt,85.48,1,85.48,5,May,2
+2024-05-16 06:45:02.702702,Central,Clothing,Jacket,56.5,3,169.5,5,May,2
+2024-05-16 15:31:10.270270,South,Home & Garden,Wall Art,60.64,3,181.92,5,May,2
+2024-05-17 00:17:17.837837,North,Home & Garden,LED Lamp,46.76,5,233.8,5,May,2
+2024-05-17 09:03:25.405405,West,Electronics,Tablet,417.07,5,2085.35,5,May,2
+2024-05-17 17:49:32.972972,East,Electronics,Smart Watch,355.7,3,1067.1,5,May,2
+2024-05-18 02:35:40.540540,Central,Clothing,T-Shirt,70.53,1,70.53,5,May,2
+2024-05-18 11:21:48.108108,Central,Clothing,Jacket,74.44,2,148.88,5,May,2
+2024-05-18 20:07:55.675675,North,Sports,Yoga Mat,57.01,4,228.04,5,May,2
+2024-05-19 04:54:03.243243,South,Food & Beverage,Energy Drink,24.24,5,121.2,5,May,2
+2024-05-19 13:40:10.810810,North,Home & Garden,Storage Box,52.95,1,52.95,5,May,2
+2024-05-19 22:26:18.378378,North,Electronics,Tablet,358.12,5,1790.6,5,May,2
+2024-05-20 07:12:25.945945,South,Electronics,Headphones,370.7,4,1482.8,5,May,2
+2024-05-20 15:58:33.513513,South,Food & Beverage,Tea Set,31.1,4,124.4,5,May,2
+2024-05-21 00:44:41.081081,East,Sports,Dumbbells,68.18,2,136.36,5,May,2
+2024-05-21 09:30:48.648648,North,Home & Garden,LED Lamp,67.34,4,269.36,5,May,2
+2024-05-21 18:16:56.216216,West,Home & Garden,LED Lamp,66.12,5,330.6,5,May,2
+2024-05-22 03:03:03.783783,North,Electronics,Smartphone,407.23,4,1628.92,5,May,2
+2024-05-22 11:49:11.351351,West,Electronics,Headphones,323.97,5,1619.85,5,May,2
+2024-05-22 20:35:18.918918,Central,Home & Garden,Cushion Set,58.04,4,232.16,5,May,2
+2024-05-23 05:21:26.486486,Central,Electronics,Laptop,232.3,2,464.6,5,May,2
+2024-05-23 14:07:34.054054,West,Electronics,Smart Watch,397.69,2,795.38,5,May,2
+2024-05-23 22:53:41.621621,North,Sports,Water Bottle,70.55,5,352.75,5,May,2
+2024-05-24 07:39:49.189189,Central,Clothing,T-Shirt,58.62,1,58.62,5,May,2
+2024-05-24 16:25:56.756756,East,Electronics,Laptop,408.07,2,816.14,5,May,2
+2024-05-25 01:12:04.324324,East,Home & Garden,LED Lamp,59.81,4,239.24,5,May,2
+2024-05-25 09:58:11.891891,South,Sports,Water Bottle,88.07,1,88.07,5,May,2
+2024-05-25 18:44:19.459459,Central,Clothing,Jeans,60.27,2,120.54,5,May,2
+2024-05-26 03:30:27.027027,North,Food & Beverage,Energy Drink,23.95,3,71.85,5,May,2
+2024-05-26 12:16:34.594594,South,Clothing,Jacket,52.73,4,210.92,5,May,2
+2024-05-26 21:02:42.162162,North,Clothing,Jeans,69.61,5,348.05,5,May,2
+2024-05-27 05:48:49.729729,North,Electronics,Headphones,355.5,5,1777.5,5,May,2
+2024-05-27 14:34:57.297297,East,Home & Garden,Cushion Set,45.85,1,45.85,5,May,2
+2024-05-27 23:21:04.864864,South,Sports,Jump Rope,60.36,2,120.72,5,May,2
+2024-05-28 08:07:12.432432,West,Home & Garden,Plant Pot,34.38,4,137.52,5,May,2
+2024-05-28 16:53:20.000000,West,Home & Garden,Storage Box,47.32,4,189.28,5,May,2
+2024-05-29 01:39:27.567567,South,Sports,Running Shoes,97.61,3,292.83,5,May,2
+2024-05-29 10:25:35.135135,East,Food & Beverage,Tea Set,21.34,1,21.34,5,May,2
+2024-05-29 19:11:42.702702,South,Clothing,Jacket,44.77,1,44.77,5,May,2
+2024-05-30 03:57:50.270270,East,Food & Beverage,Coffee Beans,18.99,4,75.96,5,May,2
+2024-05-30 12:43:57.837837,North,Food & Beverage,Energy Drink,27.69,1,27.69,5,May,2
+2024-05-30 21:30:05.405405,West,Sports,Water Bottle,67.12,4,268.48,5,May,2
+2024-05-31 06:16:12.972972,Central,Home & Garden,LED Lamp,63.42,5,317.1,5,May,2
+2024-05-31 15:02:20.540540,West,Food & Beverage,Snack Pack,27.13,5,135.65,5,May,2
+2024-05-31 23:48:28.108108,South,Sports,Jump Rope,64.56,5,322.8,5,May,2
+2024-06-01 08:34:35.675675,South,Sports,Dumbbells,68.14,5,340.7,6,Jun,2
+2024-06-01 17:20:43.243243,Central,Electronics,Smart Watch,410.23,5,2051.15,6,Jun,2
+2024-06-02 02:06:50.810810,South,Sports,Jump Rope,60.14,4,240.56,6,Jun,2
+2024-06-02 10:52:58.378378,North,Electronics,Tablet,341.51,5,1707.55,6,Jun,2
+2024-06-02 19:39:05.945945,South,Home & Garden,Storage Box,36.08,2,72.16,6,Jun,2
+2024-06-03 04:25:13.513513,South,Home & Garden,Wall Art,48.64,1,48.64,6,Jun,2
+2024-06-03 13:11:21.081081,Central,Sports,Water Bottle,85.4,5,427.0,6,Jun,2
+2024-06-03 21:57:28.648648,North,Clothing,Sneakers,87.86,1,87.86,6,Jun,2
+2024-06-04 06:43:36.216216,North,Electronics,Laptop,404.13,5,2020.65,6,Jun,2
+2024-06-04 15:29:43.783783,South,Electronics,Smartphone,219.22,4,876.88,6,Jun,2
+2024-06-05 00:15:51.351351,East,Sports,Water Bottle,87.71,3,263.13,6,Jun,2
+2024-06-05 09:01:58.918918,West,Electronics,Laptop,318.15,5,1590.75,6,Jun,2
+2024-06-05 17:48:06.486486,West,Food & Beverage,Tea Set,27.74,5,138.7,6,Jun,2
+2024-06-06 02:34:14.054054,East,Sports,Yoga Mat,98.18,3,294.54,6,Jun,2
+2024-06-06 11:20:21.621621,Central,Food & Beverage,Coffee Beans,27.67,2,55.34,6,Jun,2
+2024-06-06 20:06:29.189189,West,Home & Garden,Cushion Set,59.39,3,178.17,6,Jun,2
+2024-06-07 04:52:36.756756,East,Home & Garden,Cushion Set,46.34,5,231.7,6,Jun,2
+2024-06-07 13:38:44.324324,North,Clothing,Dress,56.18,1,56.18,6,Jun,2
+2024-06-07 22:24:51.891891,South,Electronics,Smartphone,212.5,4,850.0,6,Jun,2
+2024-06-08 07:10:59.459459,North,Home & Garden,Plant Pot,66.05,2,132.1,6,Jun,2
+2024-06-08 15:57:07.027027,West,Clothing,Sneakers,56.06,2,112.12,6,Jun,2
+2024-06-09 00:43:14.594594,West,Sports,Jump Rope,66.02,2,132.04,6,Jun,2
+2024-06-09 09:29:22.162162,North,Electronics,Smartphone,299.32,3,897.96,6,Jun,2
+2024-06-09 18:15:29.729729,North,Home & Garden,LED Lamp,37.39,4,149.56,6,Jun,2
+2024-06-10 03:01:37.297297,West,Home & Garden,Storage Box,38.61,1,38.61,6,Jun,2
+2024-06-10 11:47:44.864864,South,Sports,Running Shoes,108.22,1,108.22,6,Jun,2
+2024-06-10 20:33:52.432432,South,Home & Garden,Plant Pot,54.4,5,272.0,6,Jun,2
+2024-06-11 05:20:00.000000,East,Home & Garden,Cushion Set,41.2,4,164.8,6,Jun,2
+2024-06-11 14:06:07.567567,South,Sports,Jump Rope,62.91,5,314.55,6,Jun,2
+2024-06-11 22:52:15.135135,South,Home & Garden,Cushion Set,39.19,3,117.57,6,Jun,2
+2024-06-12 07:38:22.702702,East,Home & Garden,Storage Box,58.79,1,58.79,6,Jun,2
+2024-06-12 16:24:30.270270,Central,Food & Beverage,Snack Pack,19.38,4,77.52,6,Jun,2
+2024-06-13 01:10:37.837837,South,Electronics,Smart Watch,343.93,1,343.93,6,Jun,2
+2024-06-13 09:56:45.405405,East,Home & Garden,Storage Box,67.21,3,201.63,6,Jun,2
+2024-06-13 18:42:52.972972,East,Clothing,Jeans,56.92,5,284.6,6,Jun,2
+2024-06-14 03:29:00.540540,South,Food & Beverage,Snack Pack,24.61,5,123.05,6,Jun,2
+2024-06-14 12:15:08.108108,West,Electronics,Headphones,211.26,2,422.52,6,Jun,2
+2024-06-14 21:01:15.675675,North,Clothing,Dress,42.53,1,42.53,6,Jun,2
+2024-06-15 05:47:23.243243,North,Clothing,Sneakers,74.56,3,223.68,6,Jun,2
+2024-06-15 14:33:30.810810,South,Food & Beverage,Tea Set,24.87,5,124.35,6,Jun,2
+2024-06-15 23:19:38.378378,South,Home & Garden,Wall Art,63.4,3,190.2,6,Jun,2
+2024-06-16 08:05:45.945945,Central,Clothing,Sneakers,42.09,5,210.45,6,Jun,2
+2024-06-16 16:51:53.513513,West,Clothing,Dress,80.12,4,320.48,6,Jun,2
+2024-06-17 01:38:01.081081,Central,Electronics,Headphones,364.16,5,1820.8,6,Jun,2
+2024-06-17 10:24:08.648648,West,Clothing,Dress,44.53,2,89.06,6,Jun,2
+2024-06-17 19:10:16.216216,West,Clothing,Jacket,81.6,1,81.6,6,Jun,2
+2024-06-18 03:56:23.783783,West,Food & Beverage,Tea Set,33.2,5,166.0,6,Jun,2
+2024-06-18 12:42:31.351351,Central,Home & Garden,Cushion Set,36.81,1,36.81,6,Jun,2
+2024-06-18 21:28:38.918918,West,Electronics,Smartphone,225.01,4,900.04,6,Jun,2
+2024-06-19 06:14:46.486486,North,Food & Beverage,Snack Pack,36.16,5,180.8,6,Jun,2
+2024-06-19 15:00:54.054054,West,Electronics,Laptop,329.08,3,987.24,6,Jun,2
+2024-06-19 23:47:01.621621,North,Home & Garden,Cushion Set,65.71,5,328.55,6,Jun,2
+2024-06-20 08:33:09.189189,Central,Electronics,Headphones,445.12,3,1335.36,6,Jun,2
+2024-06-20 17:19:16.756756,North,Sports,Running Shoes,93.49,5,467.45,6,Jun,2
+2024-06-21 02:05:24.324324,Central,Electronics,Tablet,397.82,3,1193.46,6,Jun,2
+2024-06-21 10:51:31.891891,South,Clothing,Jacket,83.89,5,419.45,6,Jun,2
+2024-06-21 19:37:39.459459,North,Sports,Water Bottle,83.85,5,419.25,6,Jun,2
+2024-06-22 04:23:47.027027,West,Home & Garden,LED Lamp,33.29,2,66.58,6,Jun,2
+2024-06-22 13:09:54.594594,North,Food & Beverage,Coffee Beans,17.64,1,17.64,6,Jun,2
+2024-06-22 21:56:02.162162,West,Home & Garden,Wall Art,45.86,4,183.44,6,Jun,2
+2024-06-23 06:42:09.729729,Central,Electronics,Headphones,226.55,4,906.2,6,Jun,2
+2024-06-23 15:28:17.297297,East,Clothing,Dress,55.23,2,110.46,6,Jun,2
+2024-06-24 00:14:24.864864,Central,Clothing,T-Shirt,54.87,1,54.87,6,Jun,2
+2024-06-24 09:00:32.432432,East,Sports,Water Bottle,60.01,2,120.02,6,Jun,2
+2024-06-24 17:46:40.000000,Central,Food & Beverage,Coffee Beans,28.15,1,28.15,6,Jun,2
+2024-06-25 02:32:47.567567,East,Food & Beverage,Protein Shake,36.77,5,183.85,6,Jun,2
+2024-06-25 11:18:55.135135,West,Clothing,Jeans,79.81,1,79.81,6,Jun,2
+2024-06-25 20:05:02.702702,Central,Sports,Dumbbells,72.42,3,217.26,6,Jun,2
+2024-06-26 04:51:10.270270,North,Clothing,Sneakers,64.27,1,64.27,6,Jun,2
+2024-06-26 13:37:17.837837,North,Sports,Water Bottle,67.71,1,67.71,6,Jun,2
+2024-06-26 22:23:25.405405,West,Clothing,Sneakers,62.06,1,62.06,6,Jun,2
+2024-06-27 07:09:32.972972,Central,Electronics,Laptop,264.58,4,1058.32,6,Jun,2
+2024-06-27 15:55:40.540540,North,Clothing,Jacket,80.0,1,80.0,6,Jun,2
+2024-06-28 00:41:48.108108,South,Electronics,Smartphone,326.33,5,1631.65,6,Jun,2
+2024-06-28 09:27:55.675675,North,Sports,Dumbbells,98.82,2,197.64,6,Jun,2
+2024-06-28 18:14:03.243243,West,Food & Beverage,Tea Set,18.75,4,75.0,6,Jun,2
+2024-06-29 03:00:10.810810,East,Food & Beverage,Protein Shake,18.54,1,18.54,6,Jun,2
+2024-06-29 11:46:18.378378,South,Sports,Water Bottle,77.13,4,308.52,6,Jun,2
+2024-06-29 20:32:25.945945,West,Sports,Water Bottle,72.35,5,361.75,6,Jun,2
+2024-06-30 05:18:33.513513,West,Electronics,Smartphone,395.28,2,790.56,6,Jun,2
+2024-06-30 14:04:41.081081,West,Electronics,Tablet,339.29,4,1357.16,6,Jun,2
+2024-06-30 22:50:48.648648,North,Food & Beverage,Energy Drink,25.45,3,76.35,6,Jun,2
+2024-07-01 07:36:56.216216,East,Food & Beverage,Tea Set,21.41,4,85.64,7,Jul,3
+2024-07-01 16:23:03.783783,West,Clothing,Dress,78.36,5,391.8,7,Jul,3
+2024-07-02 01:09:11.351351,South,Sports,Yoga Mat,66.11,4,264.44,7,Jul,3
+2024-07-02 09:55:18.918918,East,Home & Garden,LED Lamp,44.57,3,133.71,7,Jul,3
+2024-07-02 18:41:26.486486,North,Clothing,Jacket,70.71,5,353.55,7,Jul,3
+2024-07-03 03:27:34.054054,Central,Home & Garden,Cushion Set,47.35,3,142.05,7,Jul,3
+2024-07-03 12:13:41.621621,East,Electronics,Headphones,331.25,1,331.25,7,Jul,3
+2024-07-03 20:59:49.189189,Central,Sports,Jump Rope,102.41,2,204.82,7,Jul,3
+2024-07-04 05:45:56.756756,South,Home & Garden,Wall Art,46.89,3,140.67,7,Jul,3
+2024-07-04 14:32:04.324324,East,Sports,Yoga Mat,89.75,1,89.75,7,Jul,3
+2024-07-04 23:18:11.891891,South,Home & Garden,LED Lamp,34.36,5,171.8,7,Jul,3
+2024-07-05 08:04:19.459459,West,Food & Beverage,Tea Set,34.66,4,138.64,7,Jul,3
+2024-07-05 16:50:27.027027,West,Clothing,Jacket,57.09,3,171.27,7,Jul,3
+2024-07-06 01:36:34.594594,West,Clothing,Dress,57.07,2,114.14,7,Jul,3
+2024-07-06 10:22:42.162162,West,Food & Beverage,Energy Drink,28.01,5,140.05,7,Jul,3
+2024-07-06 19:08:49.729729,North,Home & Garden,LED Lamp,40.14,4,160.56,7,Jul,3
+2024-07-07 03:54:57.297297,East,Clothing,T-Shirt,63.62,2,127.24,7,Jul,3
+2024-07-07 12:41:04.864864,North,Food & Beverage,Coffee Beans,34.33,3,102.99,7,Jul,3
+2024-07-07 21:27:12.432432,North,Food & Beverage,Snack Pack,20.03,2,40.06,7,Jul,3
+2024-07-08 06:13:20.000000,West,Clothing,Jacket,74.72,1,74.72,7,Jul,3
+2024-07-08 14:59:27.567567,North,Home & Garden,Wall Art,61.63,3,184.89,7,Jul,3
+2024-07-08 23:45:35.135135,North,Home & Garden,LED Lamp,39.26,5,196.3,7,Jul,3
+2024-07-09 08:31:42.702702,Central,Food & Beverage,Coffee Beans,25.67,4,102.68,7,Jul,3
+2024-07-09 17:17:50.270270,North,Home & Garden,Wall Art,59.08,3,177.24,7,Jul,3
+2024-07-10 02:03:57.837837,South,Home & Garden,Storage Box,54.93,3,164.79,7,Jul,3
+2024-07-10 10:50:05.405405,East,Food & Beverage,Snack Pack,25.3,4,101.2,7,Jul,3
+2024-07-10 19:36:12.972972,East,Sports,Running Shoes,118.52,3,355.56,7,Jul,3
+2024-07-11 04:22:20.540540,North,Home & Garden,Plant Pot,46.67,2,93.34,7,Jul,3
+2024-07-11 13:08:28.108108,East,Electronics,Tablet,408.25,3,1224.75,7,Jul,3
+2024-07-11 21:54:35.675675,West,Electronics,Headphones,445.63,1,445.63,7,Jul,3
+2024-07-12 06:40:43.243243,North,Food & Beverage,Energy Drink,23.13,4,92.52,7,Jul,3
+2024-07-12 15:26:50.810810,West,Sports,Jump Rope,62.18,1,62.18,7,Jul,3
+2024-07-13 00:12:58.378378,North,Electronics,Headphones,407.89,5,2039.45,7,Jul,3
+2024-07-13 08:59:05.945945,East,Food & Beverage,Coffee Beans,32.1,1,32.1,7,Jul,3
+2024-07-13 17:45:13.513513,West,Home & Garden,Cushion Set,63.08,2,126.16,7,Jul,3
+2024-07-14 02:31:21.081081,North,Electronics,Smart Watch,447.37,5,2236.85,7,Jul,3
+2024-07-14 11:17:28.648648,East,Electronics,Headphones,274.27,2,548.54,7,Jul,3
+2024-07-14 20:03:36.216216,Central,Sports,Jump Rope,72.15,5,360.75,7,Jul,3
+2024-07-15 04:49:43.783783,North,Food & Beverage,Energy Drink,32.25,1,32.25,7,Jul,3
+2024-07-15 13:35:51.351351,West,Sports,Yoga Mat,111.59,2,223.18,7,Jul,3
+2024-07-15 22:21:58.918918,West,Electronics,Smart Watch,428.56,1,428.56,7,Jul,3
+2024-07-16 07:08:06.486486,West,Food & Beverage,Protein Shake,26.37,5,131.85,7,Jul,3
+2024-07-16 15:54:14.054054,North,Food & Beverage,Energy Drink,31.55,4,126.2,7,Jul,3
+2024-07-17 00:40:21.621621,West,Home & Garden,Wall Art,45.34,5,226.7,7,Jul,3
+2024-07-17 09:26:29.189189,South,Food & Beverage,Energy Drink,22.93,3,68.79,7,Jul,3
+2024-07-17 18:12:36.756756,North,Electronics,Laptop,210.7,5,1053.5,7,Jul,3
+2024-07-18 02:58:44.324324,East,Home & Garden,LED Lamp,36.54,4,146.16,7,Jul,3
+2024-07-18 11:44:51.891891,North,Clothing,T-Shirt,57.9,1,57.9,7,Jul,3
+2024-07-18 20:30:59.459459,Central,Food & Beverage,Snack Pack,26.99,1,26.99,7,Jul,3
+2024-07-19 05:17:07.027027,North,Sports,Jump Rope,56.49,3,169.47,7,Jul,3
+2024-07-19 14:03:14.594594,North,Home & Garden,Wall Art,43.7,5,218.5,7,Jul,3
+2024-07-19 22:49:22.162162,South,Sports,Yoga Mat,74.78,1,74.78,7,Jul,3
+2024-07-20 07:35:29.729729,North,Electronics,Smart Watch,358.1,5,1790.5,7,Jul,3
+2024-07-20 16:21:37.297297,North,Food & Beverage,Snack Pack,18.09,3,54.27,7,Jul,3
+2024-07-21 01:07:44.864864,Central,Food & Beverage,Snack Pack,36.09,5,180.45,7,Jul,3
+2024-07-21 09:53:52.432432,East,Electronics,Headphones,308.65,5,1543.25,7,Jul,3
+2024-07-21 18:40:00.000000,West,Sports,Jump Rope,99.17,1,99.17,7,Jul,3
+2024-07-22 03:26:07.567567,West,Sports,Dumbbells,108.56,1,108.56,7,Jul,3
+2024-07-22 12:12:15.135135,North,Food & Beverage,Tea Set,29.58,2,59.16,7,Jul,3
+2024-07-22 20:58:22.702702,West,Clothing,Jeans,60.42,4,241.68,7,Jul,3
+2024-07-23 05:44:30.270270,East,Clothing,Sneakers,70.62,4,282.48,7,Jul,3
+2024-07-23 14:30:37.837837,West,Electronics,Laptop,229.24,1,229.24,7,Jul,3
+2024-07-23 23:16:45.405405,North,Clothing,Sneakers,73.03,3,219.09,7,Jul,3
+2024-07-24 08:02:52.972972,South,Food & Beverage,Tea Set,27.54,3,82.62,7,Jul,3
+2024-07-24 16:49:00.540540,West,Electronics,Laptop,251.24,3,753.72,7,Jul,3
+2024-07-25 01:35:08.108108,Central,Sports,Dumbbells,60.25,2,120.5,7,Jul,3
+2024-07-25 10:21:15.675675,West,Electronics,Laptop,280.81,1,280.81,7,Jul,3
+2024-07-25 19:07:23.243243,Central,Sports,Dumbbells,63.87,1,63.87,7,Jul,3
+2024-07-26 03:53:30.810810,West,Electronics,Laptop,302.97,3,908.91,7,Jul,3
+2024-07-26 12:39:38.378378,East,Clothing,Dress,45.73,1,45.73,7,Jul,3
+2024-07-26 21:25:45.945945,West,Sports,Dumbbells,70.48,3,211.44,7,Jul,3
+2024-07-27 06:11:53.513513,West,Food & Beverage,Energy Drink,35.83,3,107.49,7,Jul,3
+2024-07-27 14:58:01.081081,North,Clothing,Jacket,43.32,4,173.28,7,Jul,3
+2024-07-27 23:44:08.648648,West,Electronics,Smartphone,313.33,4,1253.32,7,Jul,3
+2024-07-28 08:30:16.216216,North,Sports,Yoga Mat,116.59,3,349.77,7,Jul,3
+2024-07-28 17:16:23.783783,West,Sports,Dumbbells,80.25,3,240.75,7,Jul,3
+2024-07-29 02:02:31.351351,East,Food & Beverage,Snack Pack,23.72,5,118.6,7,Jul,3
+2024-07-29 10:48:38.918918,West,Clothing,Dress,68.87,4,275.48,7,Jul,3
+2024-07-29 19:34:46.486486,South,Electronics,Smart Watch,326.54,3,979.62,7,Jul,3
+2024-07-30 04:20:54.054054,Central,Food & Beverage,Snack Pack,25.18,3,75.54,7,Jul,3
+2024-07-30 13:07:01.621621,South,Food & Beverage,Snack Pack,25.41,3,76.23,7,Jul,3
+2024-07-30 21:53:09.189189,South,Sports,Jump Rope,113.61,5,568.05,7,Jul,3
+2024-07-31 06:39:16.756756,West,Sports,Dumbbells,76.09,4,304.36,7,Jul,3
+2024-07-31 15:25:24.324324,North,Clothing,Dress,89.23,5,446.15,7,Jul,3
+2024-08-01 00:11:31.891891,North,Food & Beverage,Energy Drink,25.21,4,100.84,8,Aug,3
+2024-08-01 08:57:39.459459,North,Sports,Jump Rope,91.44,2,182.88,8,Aug,3
+2024-08-01 17:43:47.027027,East,Sports,Jump Rope,109.67,3,329.01,8,Aug,3
+2024-08-02 02:29:54.594594,Central,Clothing,Jeans,51.34,1,51.34,8,Aug,3
+2024-08-02 11:16:02.162162,Central,Sports,Water Bottle,117.85,4,471.4,8,Aug,3
+2024-08-02 20:02:09.729729,West,Food & Beverage,Coffee Beans,29.16,5,145.8,8,Aug,3
+2024-08-03 04:48:17.297297,South,Food & Beverage,Tea Set,27.28,3,81.84,8,Aug,3
+2024-08-03 13:34:24.864864,East,Sports,Yoga Mat,112.34,1,112.34,8,Aug,3
+2024-08-03 22:20:32.432432,Central,Clothing,Jacket,77.08,4,308.32,8,Aug,3
+2024-08-04 07:06:40.000000,Central,Sports,Yoga Mat,90.75,3,272.25,8,Aug,3
+2024-08-04 15:52:47.567567,South,Food & Beverage,Tea Set,31.94,5,159.7,8,Aug,3
+2024-08-05 00:38:55.135135,East,Home & Garden,Storage Box,51.28,5,256.4,8,Aug,3
+2024-08-05 09:25:02.702702,North,Electronics,Headphones,420.5,4,1682.0,8,Aug,3
+2024-08-05 18:11:10.270270,East,Electronics,Tablet,333.1,4,1332.4,8,Aug,3
+2024-08-06 02:57:17.837837,South,Home & Garden,Wall Art,49.19,3,147.57,8,Aug,3
+2024-08-06 11:43:25.405405,East,Electronics,Tablet,430.5,3,1291.5,8,Aug,3
+2024-08-06 20:29:32.972972,East,Clothing,T-Shirt,84.93,3,254.79,8,Aug,3
+2024-08-07 05:15:40.540540,East,Clothing,Dress,70.9,4,283.6,8,Aug,3
+2024-08-07 14:01:48.108108,North,Sports,Running Shoes,59.81,5,299.05,8,Aug,3
+2024-08-07 22:47:55.675675,North,Electronics,Laptop,281.62,3,844.86,8,Aug,3
+2024-08-08 07:34:03.243243,Central,Food & Beverage,Snack Pack,27.71,5,138.55,8,Aug,3
+2024-08-08 16:20:10.810810,East,Clothing,Sneakers,83.86,2,167.72,8,Aug,3
+2024-08-09 01:06:18.378378,West,Clothing,Sneakers,80.61,3,241.83,8,Aug,3
+2024-08-09 09:52:25.945945,East,Electronics,Tablet,258.16,2,516.32,8,Aug,3
+2024-08-09 18:38:33.513513,North,Electronics,Tablet,292.03,5,1460.15,8,Aug,3
+2024-08-10 03:24:41.081081,Central,Electronics,Smart Watch,390.82,5,1954.1,8,Aug,3
+2024-08-10 12:10:48.648648,North,Home & Garden,Plant Pot,61.95,2,123.9,8,Aug,3
+2024-08-10 20:56:56.216216,West,Electronics,Smartphone,307.71,3,923.13,8,Aug,3
+2024-08-11 05:43:03.783783,West,Food & Beverage,Snack Pack,29.04,2,58.08,8,Aug,3
+2024-08-11 14:29:11.351351,East,Sports,Jump Rope,89.44,2,178.88,8,Aug,3
+2024-08-11 23:15:18.918918,South,Electronics,Smartphone,268.14,4,1072.56,8,Aug,3
+2024-08-12 08:01:26.486486,South,Clothing,Jeans,61.34,4,245.36,8,Aug,3
+2024-08-12 16:47:34.054054,East,Clothing,Jacket,43.06,5,215.3,8,Aug,3
+2024-08-13 01:33:41.621621,North,Electronics,Laptop,262.63,5,1313.15,8,Aug,3
+2024-08-13 10:19:49.189189,Central,Sports,Running Shoes,82.63,1,82.63,8,Aug,3
+2024-08-13 19:05:56.756756,South,Electronics,Smartphone,407.14,4,1628.56,8,Aug,3
+2024-08-14 03:52:04.324324,South,Home & Garden,LED Lamp,57.2,4,228.8,8,Aug,3
+2024-08-14 12:38:11.891891,Central,Sports,Water Bottle,114.67,2,229.34,8,Aug,3
+2024-08-14 21:24:19.459459,South,Home & Garden,LED Lamp,61.16,3,183.48,8,Aug,3
+2024-08-15 06:10:27.027027,North,Electronics,Headphones,286.22,1,286.22,8,Aug,3
+2024-08-15 14:56:34.594594,South,Clothing,Sneakers,76.32,1,76.32,8,Aug,3
+2024-08-15 23:42:42.162162,Central,Clothing,T-Shirt,87.14,5,435.7,8,Aug,3
+2024-08-16 08:28:49.729729,North,Home & Garden,Cushion Set,44.47,3,133.41,8,Aug,3
+2024-08-16 17:14:57.297297,South,Electronics,Tablet,285.2,4,1140.8,8,Aug,3
+2024-08-17 02:01:04.864864,Central,Clothing,Jacket,62.27,4,249.08,8,Aug,3
+2024-08-17 10:47:12.432432,North,Food & Beverage,Tea Set,31.24,2,62.48,8,Aug,3
+2024-08-17 19:33:20.000000,West,Sports,Yoga Mat,96.49,2,192.98,8,Aug,3
+2024-08-18 04:19:27.567567,East,Sports,Jump Rope,98.65,1,98.65,8,Aug,3
+2024-08-18 13:05:35.135135,North,Home & Garden,Cushion Set,55.84,1,55.84,8,Aug,3
+2024-08-18 21:51:42.702702,West,Electronics,Smart Watch,397.64,4,1590.56,8,Aug,3
+2024-08-19 06:37:50.270270,North,Sports,Dumbbells,79.04,4,316.16,8,Aug,3
+2024-08-19 15:23:57.837837,South,Electronics,Tablet,362.26,3,1086.78,8,Aug,3
+2024-08-20 00:10:05.405405,West,Home & Garden,Plant Pot,62.42,5,312.1,8,Aug,3
+2024-08-20 08:56:12.972972,Central,Clothing,Sneakers,61.96,2,123.92,8,Aug,3
+2024-08-20 17:42:20.540540,East,Electronics,Laptop,385.32,1,385.32,8,Aug,3
+2024-08-21 02:28:28.108108,Central,Home & Garden,Storage Box,32.79,1,32.79,8,Aug,3
+2024-08-21 11:14:35.675675,East,Home & Garden,LED Lamp,42.86,4,171.44,8,Aug,3
+2024-08-21 20:00:43.243243,West,Home & Garden,Storage Box,57.18,1,57.18,8,Aug,3
+2024-08-22 04:46:50.810810,West,Home & Garden,Storage Box,33.05,5,165.25,8,Aug,3
+2024-08-22 13:32:58.378378,South,Electronics,Laptop,340.51,5,1702.55,8,Aug,3
+2024-08-22 22:19:05.945945,Central,Clothing,Sneakers,85.73,2,171.46,8,Aug,3
+2024-08-23 07:05:13.513513,South,Electronics,Headphones,217.54,3,652.62,8,Aug,3
+2024-08-23 15:51:21.081081,West,Electronics,Headphones,212.38,3,637.14,8,Aug,3
+2024-08-24 00:37:28.648648,South,Electronics,Headphones,334.57,1,334.57,8,Aug,3
+2024-08-24 09:23:36.216216,North,Home & Garden,Wall Art,50.27,2,100.54,8,Aug,3
+2024-08-24 18:09:43.783783,Central,Home & Garden,Cushion Set,34.25,1,34.25,8,Aug,3
+2024-08-25 02:55:51.351351,Central,Clothing,Sneakers,58.41,2,116.82,8,Aug,3
+2024-08-25 11:41:58.918918,West,Home & Garden,Plant Pot,31.55,3,94.65,8,Aug,3
+2024-08-25 20:28:06.486486,Central,Sports,Water Bottle,118.35,3,355.05,8,Aug,3
+2024-08-26 05:14:14.054054,North,Electronics,Tablet,355.48,5,1777.4,8,Aug,3
+2024-08-26 14:00:21.621621,East,Food & Beverage,Energy Drink,31.7,5,158.5,8,Aug,3
+2024-08-26 22:46:29.189189,West,Clothing,Jeans,64.72,4,258.88,8,Aug,3
+2024-08-27 07:32:36.756756,West,Home & Garden,LED Lamp,65.98,1,65.98,8,Aug,3
+2024-08-27 16:18:44.324324,South,Sports,Water Bottle,97.25,4,389.0,8,Aug,3
+2024-08-28 01:04:51.891891,East,Electronics,Laptop,384.15,2,768.3,8,Aug,3
+2024-08-28 09:50:59.459459,North,Electronics,Smartphone,397.52,5,1987.6,8,Aug,3
+2024-08-28 18:37:07.027027,Central,Food & Beverage,Snack Pack,33.72,4,134.88,8,Aug,3
+2024-08-29 03:23:14.594594,East,Home & Garden,Cushion Set,60.65,4,242.6,8,Aug,3
+2024-08-29 12:09:22.162162,North,Home & Garden,Plant Pot,56.34,2,112.68,8,Aug,3
+2024-08-29 20:55:29.729729,Central,Electronics,Smartphone,329.35,1,329.35,8,Aug,3
+2024-08-30 05:41:37.297297,South,Food & Beverage,Coffee Beans,23.54,2,47.08,8,Aug,3
+2024-08-30 14:27:44.864864,Central,Sports,Dumbbells,117.59,2,235.18,8,Aug,3
+2024-08-30 23:13:52.432432,East,Clothing,Sneakers,49.96,5,249.8,8,Aug,3
+2024-08-31 08:00:00.000000,East,Home & Garden,Storage Box,55.78,1,55.78,8,Aug,3
+2024-08-31 16:46:07.567567,South,Food & Beverage,Tea Set,34.58,4,138.32,8,Aug,3
+2024-09-01 01:32:15.135135,West,Home & Garden,Plant Pot,65.75,3,197.25,9,Sep,3
+2024-09-01 10:18:22.702702,West,Clothing,T-Shirt,54.46,1,54.46,9,Sep,3
+2024-09-01 19:04:30.270270,South,Clothing,Jacket,89.1,4,356.4,9,Sep,3
+2024-09-02 03:50:37.837837,Central,Home & Garden,Cushion Set,64.18,2,128.36,9,Sep,3
+2024-09-02 12:36:45.405405,East,Electronics,Tablet,335.15,2,670.3,9,Sep,3
+2024-09-02 21:22:52.972972,South,Clothing,Sneakers,64.89,4,259.56,9,Sep,3
+2024-09-03 06:09:00.540540,North,Electronics,Tablet,249.05,2,498.1,9,Sep,3
+2024-09-03 14:55:08.108108,North,Sports,Water Bottle,109.47,4,437.88,9,Sep,3
+2024-09-03 23:41:15.675675,West,Sports,Water Bottle,70.64,3,211.92,9,Sep,3
+2024-09-04 08:27:23.243243,West,Sports,Dumbbells,67.38,3,202.14,9,Sep,3
+2024-09-04 17:13:30.810810,North,Sports,Running Shoes,81.78,4,327.12,9,Sep,3
+2024-09-05 01:59:38.378378,South,Sports,Jump Rope,113.69,3,341.07,9,Sep,3
+2024-09-05 10:45:45.945945,North,Clothing,Jacket,44.16,5,220.8,9,Sep,3
+2024-09-05 19:31:53.513513,West,Electronics,Tablet,231.77,3,695.31,9,Sep,3
+2024-09-06 04:18:01.081081,East,Food & Beverage,Coffee Beans,23.01,1,23.01,9,Sep,3
+2024-09-06 13:04:08.648648,West,Clothing,Sneakers,60.54,5,302.7,9,Sep,3
+2024-09-06 21:50:16.216216,West,Food & Beverage,Protein Shake,34.45,1,34.45,9,Sep,3
+2024-09-07 06:36:23.783783,Central,Clothing,Jeans,88.77,2,177.54,9,Sep,3
+2024-09-07 15:22:31.351351,North,Food & Beverage,Snack Pack,18.28,2,36.56,9,Sep,3
+2024-09-08 00:08:38.918918,South,Electronics,Laptop,373.09,1,373.09,9,Sep,3
+2024-09-08 08:54:46.486486,Central,Sports,Water Bottle,102.03,3,306.09,9,Sep,3
+2024-09-08 17:40:54.054054,West,Sports,Running Shoes,104.56,3,313.68,9,Sep,3
+2024-09-09 02:27:01.621621,South,Sports,Water Bottle,113.12,5,565.6,9,Sep,3
+2024-09-09 11:13:09.189189,West,Home & Garden,LED Lamp,49.41,4,197.64,9,Sep,3
+2024-09-09 19:59:16.756756,North,Sports,Jump Rope,74.92,4,299.68,9,Sep,3
+2024-09-10 04:45:24.324324,West,Electronics,Tablet,280.86,3,842.58,9,Sep,3
+2024-09-10 13:31:31.891891,East,Sports,Yoga Mat,62.08,3,186.24,9,Sep,3
+2024-09-10 22:17:39.459459,South,Sports,Water Bottle,105.53,2,211.06,9,Sep,3
+2024-09-11 07:03:47.027027,South,Home & Garden,Cushion Set,63.03,5,315.15,9,Sep,3
+2024-09-11 15:49:54.594594,Central,Home & Garden,Storage Box,45.61,5,228.05,9,Sep,3
+2024-09-12 00:36:02.162162,Central,Electronics,Laptop,309.98,5,1549.9,9,Sep,3
+2024-09-12 09:22:09.729729,Central,Electronics,Smartphone,282.95,3,848.85,9,Sep,3
+2024-09-12 18:08:17.297297,West,Food & Beverage,Energy Drink,23.7,3,71.1,9,Sep,3
+2024-09-13 02:54:24.864864,Central,Home & Garden,Plant Pot,58.83,2,117.66,9,Sep,3
+2024-09-13 11:40:32.432432,North,Clothing,Sneakers,54.14,3,162.42,9,Sep,3
+2024-09-13 20:26:40.000000,West,Electronics,Tablet,446.37,5,2231.85,9,Sep,3
+2024-09-14 05:12:47.567567,East,Sports,Yoga Mat,82.53,2,165.06,9,Sep,3
+2024-09-14 13:58:55.135135,South,Clothing,Jacket,79.47,1,79.47,9,Sep,3
+2024-09-14 22:45:02.702702,South,Electronics,Tablet,325.65,1,325.65,9,Sep,3
+2024-09-15 07:31:10.270270,North,Home & Garden,Wall Art,36.18,5,180.9,9,Sep,3
+2024-09-15 16:17:17.837837,North,Electronics,Laptop,251.3,1,251.3,9,Sep,3
+2024-09-16 01:03:25.405405,East,Electronics,Smartphone,402.84,2,805.68,9,Sep,3
+2024-09-16 09:49:32.972972,North,Sports,Yoga Mat,57.97,1,57.97,9,Sep,3
+2024-09-16 18:35:40.540540,Central,Sports,Yoga Mat,69.66,4,278.64,9,Sep,3
+2024-09-17 03:21:48.108108,East,Home & Garden,Storage Box,35.78,1,35.78,9,Sep,3
+2024-09-17 12:07:55.675675,North,Home & Garden,Storage Box,42.73,2,85.46,9,Sep,3
+2024-09-17 20:54:03.243243,South,Home & Garden,Wall Art,32.08,3,96.24,9,Sep,3
+2024-09-18 05:40:10.810810,South,Home & Garden,Cushion Set,53.67,2,107.34,9,Sep,3
+2024-09-18 14:26:18.378378,East,Sports,Water Bottle,88.07,1,88.07,9,Sep,3
+2024-09-18 23:12:25.945945,East,Electronics,Laptop,313.1,5,1565.5,9,Sep,3
+2024-09-19 07:58:33.513513,East,Food & Beverage,Tea Set,36.55,3,109.65,9,Sep,3
+2024-09-19 16:44:41.081081,North,Food & Beverage,Protein Shake,20.65,4,82.6,9,Sep,3
+2024-09-20 01:30:48.648648,East,Home & Garden,LED Lamp,49.55,3,148.65,9,Sep,3
+2024-09-20 10:16:56.216216,East,Clothing,Jacket,42.58,4,170.32,9,Sep,3
+2024-09-20 19:03:03.783783,West,Electronics,Laptop,279.03,3,837.09,9,Sep,3
+2024-09-21 03:49:11.351351,West,Sports,Running Shoes,95.76,1,95.76,9,Sep,3
+2024-09-21 12:35:18.918918,West,Sports,Yoga Mat,81.89,3,245.67,9,Sep,3
+2024-09-21 21:21:26.486486,North,Electronics,Smartphone,374.51,5,1872.55,9,Sep,3
+2024-09-22 06:07:34.054054,West,Food & Beverage,Protein Shake,37.14,4,148.56,9,Sep,3
+2024-09-22 14:53:41.621621,West,Food & Beverage,Tea Set,23.06,2,46.12,9,Sep,3
+2024-09-22 23:39:49.189189,North,Clothing,T-Shirt,42.55,5,212.75,9,Sep,3
+2024-09-23 08:25:56.756756,South,Clothing,T-Shirt,88.59,5,442.95,9,Sep,3
+2024-09-23 17:12:04.324324,Central,Home & Garden,Plant Pot,38.33,4,153.32,9,Sep,3
+2024-09-24 01:58:11.891891,East,Electronics,Laptop,334.73,3,1004.19,9,Sep,3
+2024-09-24 10:44:19.459459,South,Food & Beverage,Protein Shake,27.16,2,54.32,9,Sep,3
+2024-09-24 19:30:27.027027,South,Home & Garden,LED Lamp,53.23,3,159.69,9,Sep,3
+2024-09-25 04:16:34.594594,East,Sports,Water Bottle,83.54,4,334.16,9,Sep,3
+2024-09-25 13:02:42.162162,West,Home & Garden,Cushion Set,34.82,2,69.64,9,Sep,3
+2024-09-25 21:48:49.729729,East,Sports,Dumbbells,79.89,3,239.67,9,Sep,3
+2024-09-26 06:34:57.297297,North,Clothing,T-Shirt,74.26,1,74.26,9,Sep,3
+2024-09-26 15:21:04.864864,East,Food & Beverage,Energy Drink,29.45,5,147.25,9,Sep,3
+2024-09-27 00:07:12.432432,East,Home & Garden,Plant Pot,35.31,2,70.62,9,Sep,3
+2024-09-27 08:53:20.000000,East,Sports,Running Shoes,112.51,3,337.53,9,Sep,3
+2024-09-27 17:39:27.567567,North,Home & Garden,LED Lamp,33.32,1,33.32,9,Sep,3
+2024-09-28 02:25:35.135135,West,Electronics,Smart Watch,434.7,1,434.7,9,Sep,3
+2024-09-28 11:11:42.702702,North,Home & Garden,Cushion Set,39.44,1,39.44,9,Sep,3
+2024-09-28 19:57:50.270270,North,Sports,Dumbbells,87.87,3,263.61,9,Sep,3
+2024-09-29 04:43:57.837837,West,Clothing,Jacket,77.92,1,77.92,9,Sep,3
+2024-09-29 13:30:05.405405,Central,Home & Garden,Wall Art,49.96,3,149.88,9,Sep,3
+2024-09-29 22:16:12.972972,West,Clothing,Jacket,71.44,1,71.44,9,Sep,3
+2024-09-30 07:02:20.540540,South,Electronics,Smartphone,381.37,1,381.37,9,Sep,3
+2024-09-30 15:48:28.108108,North,Sports,Water Bottle,69.72,5,348.6,9,Sep,3
+2024-10-01 00:34:35.675675,East,Food & Beverage,Protein Shake,26.68,3,80.04,10,Oct,4
+2024-10-01 09:20:43.243243,East,Clothing,T-Shirt,70.55,2,141.1,10,Oct,4
+2024-10-01 18:06:50.810810,West,Clothing,Jacket,86.77,5,433.85,10,Oct,4
+2024-10-02 02:52:58.378378,North,Food & Beverage,Protein Shake,22.57,3,67.71,10,Oct,4
+2024-10-02 11:39:05.945945,North,Food & Beverage,Protein Shake,35.92,3,107.76,10,Oct,4
+2024-10-02 20:25:13.513513,West,Electronics,Laptop,298.43,5,1492.15,10,Oct,4
+2024-10-03 05:11:21.081081,East,Electronics,Smartphone,319.04,5,1595.2,10,Oct,4
+2024-10-03 13:57:28.648648,East,Clothing,Jacket,75.86,2,151.72,10,Oct,4
+2024-10-03 22:43:36.216216,West,Home & Garden,LED Lamp,36.7,4,146.8,10,Oct,4
+2024-10-04 07:29:43.783783,East,Clothing,Jeans,70.74,5,353.7,10,Oct,4
+2024-10-04 16:15:51.351351,East,Home & Garden,Storage Box,49.18,4,196.72,10,Oct,4
+2024-10-05 01:01:58.918918,East,Home & Garden,Plant Pot,46.25,2,92.5,10,Oct,4
+2024-10-05 09:48:06.486486,Central,Electronics,Laptop,248.51,5,1242.55,10,Oct,4
+2024-10-05 18:34:14.054054,West,Electronics,Smartphone,369.41,3,1108.23,10,Oct,4
+2024-10-06 03:20:21.621621,East,Sports,Water Bottle,63.07,5,315.35,10,Oct,4
+2024-10-06 12:06:29.189189,West,Electronics,Headphones,269.99,2,539.98,10,Oct,4
+2024-10-06 20:52:36.756756,Central,Electronics,Smart Watch,294.91,4,1179.64,10,Oct,4
+2024-10-07 05:38:44.324324,Central,Electronics,Smart Watch,288.42,2,576.84,10,Oct,4
+2024-10-07 14:24:51.891891,South,Electronics,Smartphone,435.87,1,435.87,10,Oct,4
+2024-10-07 23:10:59.459459,Central,Electronics,Smart Watch,304.26,3,912.78,10,Oct,4
+2024-10-08 07:57:07.027027,North,Sports,Running Shoes,110.96,2,221.92,10,Oct,4
+2024-10-08 16:43:14.594594,East,Electronics,Headphones,309.48,1,309.48,10,Oct,4
+2024-10-09 01:29:22.162162,Central,Sports,Jump Rope,102.2,4,408.8,10,Oct,4
+2024-10-09 10:15:29.729729,Central,Sports,Yoga Mat,102.0,4,408.0,10,Oct,4
+2024-10-09 19:01:37.297297,North,Clothing,T-Shirt,61.88,2,123.76,10,Oct,4
+2024-10-10 03:47:44.864864,South,Food & Beverage,Protein Shake,30.19,3,90.57,10,Oct,4
+2024-10-10 12:33:52.432432,North,Home & Garden,LED Lamp,39.13,3,117.39,10,Oct,4
+2024-10-10 21:20:00.000000,East,Food & Beverage,Energy Drink,28.64,1,28.64,10,Oct,4
+2024-10-11 06:06:07.567567,East,Electronics,Tablet,377.14,2,754.28,10,Oct,4
+2024-10-11 14:52:15.135135,South,Electronics,Smart Watch,288.61,5,1443.05,10,Oct,4
+2024-10-11 23:38:22.702702,Central,Electronics,Smartphone,337.8,5,1689.0,10,Oct,4
+2024-10-12 08:24:30.270270,Central,Electronics,Smart Watch,290.93,2,581.86,10,Oct,4
+2024-10-12 17:10:37.837837,Central,Electronics,Smart Watch,393.55,3,1180.65,10,Oct,4
+2024-10-13 01:56:45.405405,Central,Clothing,T-Shirt,79.27,1,79.27,10,Oct,4
+2024-10-13 10:42:52.972972,East,Food & Beverage,Coffee Beans,26.99,5,134.95,10,Oct,4
+2024-10-13 19:29:00.540540,South,Sports,Running Shoes,72.21,1,72.21,10,Oct,4
+2024-10-14 04:15:08.108108,North,Home & Garden,Plant Pot,48.24,1,48.24,10,Oct,4
+2024-10-14 13:01:15.675675,East,Food & Beverage,Energy Drink,23.21,5,116.05,10,Oct,4
+2024-10-14 21:47:23.243243,South,Food & Beverage,Snack Pack,25.59,3,76.77,10,Oct,4
+2024-10-15 06:33:30.810810,North,Food & Beverage,Tea Set,33.57,3,100.71,10,Oct,4
+2024-10-15 15:19:38.378378,North,Clothing,Dress,77.67,4,310.68,10,Oct,4
+2024-10-16 00:05:45.945945,North,Home & Garden,Plant Pot,34.17,2,68.34,10,Oct,4
+2024-10-16 08:51:53.513513,West,Sports,Jump Rope,119.82,3,359.46,10,Oct,4
+2024-10-16 17:38:01.081081,East,Clothing,Sneakers,52.57,3,157.71,10,Oct,4
+2024-10-17 02:24:08.648648,West,Home & Garden,Cushion Set,57.52,2,115.04,10,Oct,4
+2024-10-17 11:10:16.216216,East,Food & Beverage,Snack Pack,34.13,1,34.13,10,Oct,4
+2024-10-17 19:56:23.783783,West,Electronics,Headphones,232.89,1,232.89,10,Oct,4
+2024-10-18 04:42:31.351351,South,Home & Garden,Plant Pot,51.23,5,256.15,10,Oct,4
+2024-10-18 13:28:38.918918,North,Clothing,Dress,42.7,3,128.1,10,Oct,4
+2024-10-18 22:14:46.486486,East,Home & Garden,Storage Box,37.62,1,37.62,10,Oct,4
+2024-10-19 07:00:54.054054,South,Home & Garden,Storage Box,64.2,3,192.6,10,Oct,4
+2024-10-19 15:47:01.621621,West,Sports,Dumbbells,110.57,5,552.85,10,Oct,4
+2024-10-20 00:33:09.189189,South,Clothing,Dress,61.92,3,185.76,10,Oct,4
+2024-10-20 09:19:16.756756,Central,Food & Beverage,Coffee Beans,21.8,4,87.2,10,Oct,4
+2024-10-20 18:05:24.324324,East,Clothing,Dress,51.02,1,51.02,10,Oct,4
+2024-10-21 02:51:31.891891,South,Clothing,Jeans,60.37,2,120.74,10,Oct,4
+2024-10-21 11:37:39.459459,North,Clothing,T-Shirt,54.67,3,164.01,10,Oct,4
+2024-10-21 20:23:47.027027,Central,Sports,Yoga Mat,108.86,5,544.3,10,Oct,4
+2024-10-22 05:09:54.594594,East,Clothing,Sneakers,70.57,2,141.14,10,Oct,4
+2024-10-22 13:56:02.162162,West,Sports,Water Bottle,105.51,4,422.04,10,Oct,4
+2024-10-22 22:42:09.729729,West,Home & Garden,Plant Pot,39.32,5,196.6,10,Oct,4
+2024-10-23 07:28:17.297297,East,Sports,Jump Rope,108.76,4,435.04,10,Oct,4
+2024-10-23 16:14:24.864864,East,Clothing,T-Shirt,66.68,5,333.4,10,Oct,4
+2024-10-24 01:00:32.432432,South,Sports,Dumbbells,103.87,1,103.87,10,Oct,4
+2024-10-24 09:46:40.000000,West,Sports,Running Shoes,113.8,5,569.0,10,Oct,4
+2024-10-24 18:32:47.567567,South,Food & Beverage,Tea Set,17.61,3,52.83,10,Oct,4
+2024-10-25 03:18:55.135135,Central,Food & Beverage,Tea Set,20.1,4,80.4,10,Oct,4
+2024-10-25 12:05:02.702702,Central,Food & Beverage,Snack Pack,33.17,3,99.51,10,Oct,4
+2024-10-25 20:51:10.270270,East,Home & Garden,Storage Box,32.07,2,64.14,10,Oct,4
+2024-10-26 05:37:17.837837,East,Electronics,Headphones,211.28,3,633.84,10,Oct,4
+2024-10-26 14:23:25.405405,Central,Sports,Jump Rope,93.56,1,93.56,10,Oct,4
+2024-10-26 23:09:32.972972,Central,Home & Garden,Storage Box,58.74,3,176.22,10,Oct,4
+2024-10-27 07:55:40.540540,Central,Clothing,Jeans,60.68,4,242.72,10,Oct,4
+2024-10-27 16:41:48.108108,South,Food & Beverage,Snack Pack,24.34,5,121.7,10,Oct,4
+2024-10-28 01:27:55.675675,East,Food & Beverage,Tea Set,26.36,2,52.72,10,Oct,4
+2024-10-28 10:14:03.243243,South,Home & Garden,Plant Pot,57.24,1,57.24,10,Oct,4
+2024-10-28 19:00:10.810810,Central,Food & Beverage,Snack Pack,31.0,2,62.0,10,Oct,4
+2024-10-29 03:46:18.378378,West,Food & Beverage,Tea Set,27.51,1,27.51,10,Oct,4
+2024-10-29 12:32:25.945945,North,Food & Beverage,Coffee Beans,18.9,3,56.7,10,Oct,4
+2024-10-29 21:18:33.513513,North,Electronics,Headphones,253.05,4,1012.2,10,Oct,4
+2024-10-30 06:04:41.081081,Central,Clothing,T-Shirt,87.54,2,175.08,10,Oct,4
+2024-10-30 14:50:48.648648,North,Home & Garden,LED Lamp,53.45,3,160.35,10,Oct,4
+2024-10-30 23:36:56.216216,East,Home & Garden,Wall Art,54.51,2,109.02,10,Oct,4
+2024-10-31 08:23:03.783783,South,Sports,Jump Rope,92.65,2,185.3,10,Oct,4
+2024-10-31 17:09:11.351351,East,Home & Garden,LED Lamp,52.84,3,158.52,10,Oct,4
+2024-11-01 01:55:18.918918,South,Home & Garden,Storage Box,34.54,4,138.16,11,Nov,4
+2024-11-01 10:41:26.486486,Central,Home & Garden,Cushion Set,66.64,3,199.92,11,Nov,4
+2024-11-01 19:27:34.054054,East,Sports,Yoga Mat,68.84,5,344.2,11,Nov,4
+2024-11-02 04:13:41.621621,North,Clothing,T-Shirt,64.32,5,321.6,11,Nov,4
+2024-11-02 12:59:49.189189,Central,Home & Garden,Wall Art,66.61,1,66.61,11,Nov,4
+2024-11-02 21:45:56.756756,Central,Electronics,Smartphone,230.42,3,691.26,11,Nov,4
+2024-11-03 06:32:04.324324,West,Clothing,Jeans,50.07,3,150.21,11,Nov,4
+2024-11-03 15:18:11.891891,South,Home & Garden,LED Lamp,34.19,5,170.95,11,Nov,4
+2024-11-04 00:04:19.459459,Central,Home & Garden,Cushion Set,58.83,4,235.32,11,Nov,4
+2024-11-04 08:50:27.027027,West,Food & Beverage,Tea Set,34.03,4,136.12,11,Nov,4
+2024-11-04 17:36:34.594594,Central,Electronics,Headphones,282.59,4,1130.36,11,Nov,4
+2024-11-05 02:22:42.162162,West,Sports,Dumbbells,65.4,2,130.8,11,Nov,4
+2024-11-05 11:08:49.729729,Central,Food & Beverage,Energy Drink,27.07,2,54.14,11,Nov,4
+2024-11-05 19:54:57.297297,West,Food & Beverage,Energy Drink,27.26,1,27.26,11,Nov,4
+2024-11-06 04:41:04.864864,North,Electronics,Smartphone,381.64,5,1908.2,11,Nov,4
+2024-11-06 13:27:12.432432,Central,Clothing,T-Shirt,58.66,2,117.32,11,Nov,4
+2024-11-06 22:13:20.000000,North,Food & Beverage,Energy Drink,34.74,5,173.7,11,Nov,4
+2024-11-07 06:59:27.567567,West,Electronics,Laptop,213.8,5,1069.0,11,Nov,4
+2024-11-07 15:45:35.135135,North,Clothing,Sneakers,65.64,4,262.56,11,Nov,4
+2024-11-08 00:31:42.702702,North,Food & Beverage,Energy Drink,34.7,2,69.4,11,Nov,4
+2024-11-08 09:17:50.270270,North,Home & Garden,Cushion Set,50.0,5,250.0,11,Nov,4
+2024-11-08 18:03:57.837837,North,Sports,Yoga Mat,67.23,3,201.69,11,Nov,4
+2024-11-09 02:50:05.405405,West,Sports,Yoga Mat,87.34,4,349.36,11,Nov,4
+2024-11-09 11:36:12.972972,Central,Home & Garden,Plant Pot,55.32,4,221.28,11,Nov,4
+2024-11-09 20:22:20.540540,West,Sports,Running Shoes,87.41,2,174.82,11,Nov,4
+2024-11-10 05:08:28.108108,East,Sports,Yoga Mat,116.09,3,348.27,11,Nov,4
+2024-11-10 13:54:35.675675,East,Home & Garden,Plant Pot,61.92,5,309.6,11,Nov,4
+2024-11-10 22:40:43.243243,North,Home & Garden,Plant Pot,40.6,5,203.0,11,Nov,4
+2024-11-11 07:26:50.810810,West,Clothing,Dress,42.03,2,84.06,11,Nov,4
+2024-11-11 16:12:58.378378,West,Clothing,T-Shirt,60.07,1,60.07,11,Nov,4
+2024-11-12 00:59:05.945945,North,Home & Garden,Plant Pot,44.14,1,44.14,11,Nov,4
+2024-11-12 09:45:13.513513,East,Clothing,Jeans,43.92,3,131.76,11,Nov,4
+2024-11-12 18:31:21.081081,Central,Clothing,Jacket,64.47,1,64.47,11,Nov,4
+2024-11-13 03:17:28.648648,Central,Home & Garden,Plant Pot,37.06,2,74.12,11,Nov,4
+2024-11-13 12:03:36.216216,Central,Clothing,T-Shirt,78.93,5,394.65,11,Nov,4
+2024-11-13 20:49:43.783783,East,Clothing,Sneakers,43.46,5,217.3,11,Nov,4
+2024-11-14 05:35:51.351351,West,Electronics,Tablet,370.81,4,1483.24,11,Nov,4
+2024-11-14 14:21:58.918918,Central,Clothing,Dress,44.41,4,177.64,11,Nov,4
+2024-11-14 23:08:06.486486,West,Electronics,Laptop,432.81,1,432.81,11,Nov,4
+2024-11-15 07:54:14.054054,East,Home & Garden,Cushion Set,47.67,1,47.67,11,Nov,4
+2024-11-15 16:40:21.621621,Central,Home & Garden,Plant Pot,35.52,1,35.52,11,Nov,4
+2024-11-16 01:26:29.189189,North,Food & Beverage,Energy Drink,29.72,2,59.44,11,Nov,4
+2024-11-16 10:12:36.756756,East,Food & Beverage,Snack Pack,30.53,1,30.53,11,Nov,4
+2024-11-16 18:58:44.324324,Central,Clothing,Sneakers,69.16,2,138.32,11,Nov,4
+2024-11-17 03:44:51.891891,East,Sports,Jump Rope,89.58,1,89.58,11,Nov,4
+2024-11-17 12:30:59.459459,East,Electronics,Tablet,292.82,1,292.82,11,Nov,4
+2024-11-17 21:17:07.027027,South,Sports,Running Shoes,98.74,3,296.22,11,Nov,4
+2024-11-18 06:03:14.594594,North,Home & Garden,Cushion Set,55.02,4,220.08,11,Nov,4
+2024-11-18 14:49:22.162162,East,Clothing,Sneakers,66.3,2,132.6,11,Nov,4
+2024-11-18 23:35:29.729729,West,Electronics,Tablet,441.21,4,1764.84,11,Nov,4
+2024-11-19 08:21:37.297297,North,Clothing,T-Shirt,58.65,4,234.6,11,Nov,4
+2024-11-19 17:07:44.864864,West,Food & Beverage,Protein Shake,24.3,3,72.9,11,Nov,4
+2024-11-20 01:53:52.432432,South,Home & Garden,Plant Pot,43.86,1,43.86,11,Nov,4
+2024-11-20 10:40:00.000000,West,Home & Garden,LED Lamp,38.65,3,115.95,11,Nov,4
+2024-11-20 19:26:07.567567,Central,Electronics,Headphones,317.21,2,634.42,11,Nov,4
+2024-11-21 04:12:15.135135,South,Food & Beverage,Protein Shake,35.6,4,142.4,11,Nov,4
+2024-11-21 12:58:22.702702,East,Clothing,Jacket,56.12,3,168.36,11,Nov,4
+2024-11-21 21:44:30.270270,North,Clothing,Jacket,42.33,4,169.32,11,Nov,4
+2024-11-22 06:30:37.837837,West,Electronics,Smart Watch,308.69,2,617.38,11,Nov,4
+2024-11-22 15:16:45.405405,West,Clothing,Dress,85.64,1,85.64,11,Nov,4
+2024-11-23 00:02:52.972972,East,Electronics,Smartphone,292.11,1,292.11,11,Nov,4
+2024-11-23 08:49:00.540540,West,Home & Garden,Plant Pot,35.82,5,179.1,11,Nov,4
+2024-11-23 17:35:08.108108,Central,Electronics,Headphones,328.28,2,656.56,11,Nov,4
+2024-11-24 02:21:15.675675,Central,Home & Garden,Plant Pot,52.51,2,105.02,11,Nov,4
+2024-11-24 11:07:23.243243,East,Sports,Yoga Mat,78.01,4,312.04,11,Nov,4
+2024-11-24 19:53:30.810810,Central,Food & Beverage,Protein Shake,33.92,3,101.76,11,Nov,4
+2024-11-25 04:39:38.378378,North,Clothing,Jeans,87.25,3,261.75,11,Nov,4
+2024-11-25 13:25:45.945945,South,Sports,Jump Rope,92.92,5,464.6,11,Nov,4
+2024-11-25 22:11:53.513513,Central,Food & Beverage,Tea Set,22.03,3,66.09,11,Nov,4
+2024-11-26 06:58:01.081081,West,Clothing,T-Shirt,71.61,3,214.83,11,Nov,4
+2024-11-26 15:44:08.648648,West,Home & Garden,Wall Art,62.93,5,314.65,11,Nov,4
+2024-11-27 00:30:16.216216,Central,Food & Beverage,Tea Set,33.87,2,67.74,11,Nov,4
+2024-11-27 09:16:23.783783,Central,Electronics,Smartphone,267.62,2,535.24,11,Nov,4
+2024-11-27 18:02:31.351351,West,Home & Garden,Plant Pot,50.35,5,251.75,11,Nov,4
+2024-11-28 02:48:38.918918,North,Electronics,Laptop,348.63,2,697.26,11,Nov,4
+2024-11-28 11:34:46.486486,East,Sports,Yoga Mat,78.45,1,78.45,11,Nov,4
+2024-11-28 20:20:54.054054,Central,Electronics,Smartphone,230.33,1,230.33,11,Nov,4
+2024-11-29 05:07:01.621621,Central,Sports,Running Shoes,92.89,5,464.45,11,Nov,4
+2024-11-29 13:53:09.189189,North,Food & Beverage,Tea Set,23.02,3,69.06,11,Nov,4
+2024-11-29 22:39:16.756756,South,Home & Garden,Storage Box,56.12,1,56.12,11,Nov,4
+2024-11-30 07:25:24.324324,Central,Clothing,Jeans,56.97,3,170.91,11,Nov,4
+2024-11-30 16:11:31.891891,West,Clothing,Jeans,68.99,5,344.95,11,Nov,4
+2024-12-01 00:57:39.459459,East,Home & Garden,Cushion Set,33.09,3,99.27,12,Dec,4
+2024-12-01 09:43:47.027027,East,Electronics,Tablet,265.56,3,796.68,12,Dec,4
+2024-12-01 18:29:54.594594,Central,Clothing,Dress,63.03,3,189.09,12,Dec,4
+2024-12-02 03:16:02.162162,East,Clothing,T-Shirt,59.04,5,295.2,12,Dec,4
+2024-12-02 12:02:09.729729,West,Clothing,Sneakers,68.7,4,274.8,12,Dec,4
+2024-12-02 20:48:17.297297,South,Home & Garden,Storage Box,37.56,5,187.8,12,Dec,4
+2024-12-03 05:34:24.864864,East,Clothing,Jacket,54.59,5,272.95,12,Dec,4
+2024-12-03 14:20:32.432432,East,Clothing,Dress,60.22,5,301.1,12,Dec,4
+2024-12-03 23:06:40.000000,South,Electronics,Tablet,285.56,2,571.12,12,Dec,4
+2024-12-04 07:52:47.567567,Central,Sports,Jump Rope,81.49,2,162.98,12,Dec,4
+2024-12-04 16:38:55.135135,Central,Food & Beverage,Tea Set,17.66,2,35.32,12,Dec,4
+2024-12-05 01:25:02.702702,West,Sports,Water Bottle,105.16,2,210.32,12,Dec,4
+2024-12-05 10:11:10.270270,North,Clothing,Jeans,56.81,4,227.24,12,Dec,4
+2024-12-05 18:57:17.837837,South,Food & Beverage,Snack Pack,17.63,1,17.63,12,Dec,4
+2024-12-06 03:43:25.405405,North,Home & Garden,Wall Art,57.72,5,288.6,12,Dec,4
+2024-12-06 12:29:32.972972,West,Food & Beverage,Coffee Beans,25.15,3,75.45,12,Dec,4
+2024-12-06 21:15:40.540540,South,Sports,Running Shoes,57.65,4,230.6,12,Dec,4
+2024-12-07 06:01:48.108108,South,Home & Garden,Plant Pot,35.83,1,35.83,12,Dec,4
+2024-12-07 14:47:55.675675,East,Electronics,Smartphone,422.91,5,2114.55,12,Dec,4
+2024-12-07 23:34:03.243243,West,Home & Garden,Plant Pot,36.2,1,36.2,12,Dec,4
+2024-12-08 08:20:10.810810,North,Clothing,Jeans,75.14,1,75.14,12,Dec,4
+2024-12-08 17:06:18.378378,West,Electronics,Tablet,290.55,2,581.1,12,Dec,4
+2024-12-09 01:52:25.945945,East,Food & Beverage,Snack Pack,34.1,5,170.5,12,Dec,4
+2024-12-09 10:38:33.513513,West,Electronics,Smartphone,218.62,2,437.24,12,Dec,4
+2024-12-09 19:24:41.081081,North,Food & Beverage,Snack Pack,17.69,3,53.07,12,Dec,4
+2024-12-10 04:10:48.648648,South,Sports,Running Shoes,116.59,1,116.59,12,Dec,4
+2024-12-10 12:56:56.216216,South,Home & Garden,Cushion Set,52.68,5,263.4,12,Dec,4
+2024-12-10 21:43:03.783783,South,Home & Garden,LED Lamp,41.41,3,124.23,12,Dec,4
+2024-12-11 06:29:11.351351,Central,Home & Garden,Wall Art,61.47,1,61.47,12,Dec,4
+2024-12-11 15:15:18.918918,West,Sports,Yoga Mat,108.31,5,541.55,12,Dec,4
+2024-12-12 00:01:26.486486,West,Clothing,Dress,44.43,4,177.72,12,Dec,4
+2024-12-12 08:47:34.054054,Central,Sports,Dumbbells,111.72,5,558.6,12,Dec,4
+2024-12-12 17:33:41.621621,East,Sports,Jump Rope,87.0,4,348.0,12,Dec,4
+2024-12-13 02:19:49.189189,South,Food & Beverage,Tea Set,21.67,5,108.35,12,Dec,4
+2024-12-13 11:05:56.756756,Central,Food & Beverage,Energy Drink,20.48,4,81.92,12,Dec,4
+2024-12-13 19:52:04.324324,Central,Clothing,Jeans,81.71,5,408.55,12,Dec,4
+2024-12-14 04:38:11.891891,Central,Food & Beverage,Protein Shake,22.43,5,112.15,12,Dec,4
+2024-12-14 13:24:19.459459,West,Home & Garden,Wall Art,42.73,1,42.73,12,Dec,4
+2024-12-14 22:10:27.027027,West,Food & Beverage,Snack Pack,30.95,1,30.95,12,Dec,4
+2024-12-15 06:56:34.594594,West,Home & Garden,Plant Pot,35.3,5,176.5,12,Dec,4
+2024-12-15 15:42:42.162162,Central,Home & Garden,Cushion Set,34.45,4,137.8,12,Dec,4
+2024-12-16 00:28:49.729729,South,Sports,Water Bottle,57.92,1,57.92,12,Dec,4
+2024-12-16 09:14:57.297297,East,Clothing,Dress,50.11,3,150.33,12,Dec,4
+2024-12-16 18:01:04.864864,Central,Electronics,Smart Watch,363.1,5,1815.5,12,Dec,4
+2024-12-17 02:47:12.432432,West,Clothing,Jacket,63.43,2,126.86,12,Dec,4
+2024-12-17 11:33:20.000000,Central,Home & Garden,Plant Pot,46.97,1,46.97,12,Dec,4
+2024-12-17 20:19:27.567567,West,Food & Beverage,Tea Set,29.56,2,59.12,12,Dec,4
+2024-12-18 05:05:35.135135,North,Home & Garden,Plant Pot,49.22,1,49.22,12,Dec,4
+2024-12-18 13:51:42.702702,South,Home & Garden,Storage Box,59.99,2,119.98,12,Dec,4
+2024-12-18 22:37:50.270270,East,Home & Garden,Wall Art,36.03,2,72.06,12,Dec,4
+2024-12-19 07:23:57.837837,Central,Food & Beverage,Snack Pack,20.2,3,60.6,12,Dec,4
+2024-12-19 16:10:05.405405,North,Clothing,Jacket,87.31,1,87.31,12,Dec,4
+2024-12-20 00:56:12.972972,West,Clothing,Dress,55.24,1,55.24,12,Dec,4
+2024-12-20 09:42:20.540540,West,Sports,Dumbbells,116.36,1,116.36,12,Dec,4
+2024-12-20 18:28:28.108108,South,Sports,Yoga Mat,72.07,5,360.35,12,Dec,4
+2024-12-21 03:14:35.675675,South,Electronics,Headphones,220.8,1,220.8,12,Dec,4
+2024-12-21 12:00:43.243243,North,Clothing,Jeans,86.59,1,86.59,12,Dec,4
+2024-12-21 20:46:50.810810,North,Home & Garden,LED Lamp,53.92,1,53.92,12,Dec,4
+2024-12-22 05:32:58.378378,West,Clothing,Dress,79.32,3,237.96,12,Dec,4
+2024-12-22 14:19:05.945945,East,Home & Garden,Wall Art,54.3,1,54.3,12,Dec,4
+2024-12-22 23:05:13.513513,West,Clothing,Sneakers,70.42,4,281.68,12,Dec,4
+2024-12-23 07:51:21.081081,South,Sports,Jump Rope,90.99,5,454.95,12,Dec,4
+2024-12-23 16:37:28.648648,South,Clothing,Jeans,61.52,4,246.08,12,Dec,4
+2024-12-24 01:23:36.216216,Central,Sports,Water Bottle,113.62,1,113.62,12,Dec,4
+2024-12-24 10:09:43.783783,West,Electronics,Smart Watch,357.48,3,1072.44,12,Dec,4
+2024-12-24 18:55:51.351351,East,Sports,Running Shoes,115.15,5,575.75,12,Dec,4
+2024-12-25 03:41:58.918918,North,Food & Beverage,Energy Drink,30.8,5,154.0,12,Dec,4
+2024-12-25 12:28:06.486486,North,Home & Garden,Plant Pot,48.08,4,192.32,12,Dec,4
+2024-12-25 21:14:14.054054,Central,Clothing,Sneakers,84.92,3,254.76,12,Dec,4
+2024-12-26 06:00:21.621621,Central,Food & Beverage,Coffee Beans,31.74,1,31.74,12,Dec,4
+2024-12-26 14:46:29.189189,Central,Home & Garden,Cushion Set,65.97,3,197.91,12,Dec,4
+2024-12-26 23:32:36.756756,Central,Sports,Yoga Mat,61.44,1,61.44,12,Dec,4
+2024-12-27 08:18:44.324324,Central,Clothing,Sneakers,60.66,1,60.66,12,Dec,4
+2024-12-27 17:04:51.891891,West,Electronics,Headphones,233.19,3,699.57,12,Dec,4
+2024-12-28 01:50:59.459459,South,Food & Beverage,Tea Set,18.82,4,75.28,12,Dec,4
+2024-12-28 10:37:07.027027,South,Food & Beverage,Coffee Beans,27.03,1,27.03,12,Dec,4
+2024-12-28 19:23:14.594594,Central,Electronics,Smartphone,416.29,5,2081.45,12,Dec,4
+2024-12-29 04:09:22.162162,East,Food & Beverage,Coffee Beans,32.27,5,161.35,12,Dec,4
+2024-12-29 12:55:29.729729,West,Food & Beverage,Energy Drink,28.95,4,115.8,12,Dec,4
+2024-12-29 21:41:37.297297,East,Electronics,Headphones,329.99,3,989.97,12,Dec,4
+2024-12-30 06:27:44.864864,Central,Sports,Running Shoes,99.12,1,99.12,12,Dec,4
+2024-12-30 15:13:52.432432,Central,Home & Garden,Wall Art,60.17,3,180.51,12,Dec,4
+2024-12-31 00:00:00.000000,South,Food & Beverage,Energy Drink,27.97,3,83.91,12,Dec,4
